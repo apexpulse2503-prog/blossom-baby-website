@@ -1,0 +1,4020 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserStatus {
+  PENDING_VERIFICATION
+  ACTIVE
+  SUSPENDED
+  DISABLED
+  DELETED
+}
+
+enum IdentityProvider {
+  EMAIL
+  PHONE
+  GOOGLE
+  APPLE
+  FACEBOOK
+  CUSTOM
+}
+
+enum SessionStatus {
+  ACTIVE
+  REVOKED
+  EXPIRED
+}
+
+enum NotificationChannel {
+  EMAIL
+  SYSTEM
+  PUSH
+  SMS
+  TELEGRAM
+  WHATSAPP
+}
+
+enum NotificationStatus {
+  QUEUED
+  PROCESSING
+  SENT
+  DELIVERED
+  FAILED
+  CANCELLED
+}
+
+enum OperationalStatus {
+  QUEUED
+  RUNNING
+  SUCCEEDED
+  FAILED
+  CANCELLED
+}
+
+enum SecuritySeverity {
+  INFO
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum AssetKind {
+  IMAGE
+  VIDEO
+  DOCUMENT
+  MEDICAL_FILE
+  USER_FILE
+}
+
+enum AssetStatus {
+  PENDING
+  READY
+  QUARANTINED
+  DELETED
+}
+
+enum FormType {
+  EARLY_ACCESS
+  NEWSLETTER
+  CONTACT
+  HEALTHCARE_PARTNER
+  ADVERTISER
+  INVESTOR
+  PRESS
+  PARTNER
+  ASK_LEIA
+  MEDIA_REQUEST
+}
+
+enum FormStatus {
+  NEW
+  REVIEWED
+  CONTACTED
+  QUALIFIED
+  REJECTED
+  ARCHIVED
+  CONVERTED
+}
+
+enum FormSource {
+  WEBSITE
+  MOBILE_APP
+  ADMIN
+  API
+  IMPORT
+  PARTNER
+}
+
+enum LeadType {
+  EARLY_ACCESS_USER
+  PARENT
+  PREGNANT_USER
+  HEALTHCARE_PARTNER
+  ADVERTISER
+  INVESTOR
+  PRESS
+  PARTNER
+  NEWSLETTER_SUBSCRIBER
+  MEDIA_CONTACT
+}
+
+enum LeadStatus {
+  NEW
+  VERIFIED
+  CONTACTED
+  QUALIFIED
+  NEGOTIATION
+  APPROVED
+  REJECTED
+  WAITING
+  CONVERTED
+  ARCHIVED
+}
+
+enum LeadSource {
+  WEBSITE_FORM
+  MOBILE_APP
+  REFERRAL
+  ORGANIC
+  PAID
+  SOCIAL
+  EMAIL
+  EVENT
+  IMPORT
+  PARTNER
+}
+
+enum LeadActivityType {
+  FORM_SUBMITTED
+  STATUS_CHANGED
+  NOTE_ADDED
+  TAG_ADDED
+  EMAIL_QUEUED
+  EMAIL_SENT
+  PROFILE_CREATED
+  ASSIGNED
+  EXPORTED
+}
+
+enum BusinessAccountType {
+  ADVERTISER
+  HEALTHCARE
+  INVESTOR
+  PARTNER
+  MEDIA
+}
+
+enum BusinessAccountStatus {
+  NEW
+  REVIEW
+  QUALIFIED
+  ACTIVE
+  SUSPENDED
+  REJECTED
+  ARCHIVED
+}
+
+enum HealthcarePartnerType {
+  DOCTOR
+  CLINIC
+  HOSPITAL
+  MATERNITY_HOSPITAL
+  LABORATORY
+  INSURANCE
+  DEVELOPMENT_CENTER
+  EDUCATIONAL_SPECIALIST
+}
+
+enum VerificationStatus {
+  UNVERIFIED
+  DOCUMENTS_REQUESTED
+  UNDER_REVIEW
+  VERIFIED
+  REJECTED
+  EXPIRED
+}
+
+enum PartnershipStatus {
+  NEW
+  CONTACTED
+  QUALIFIED
+  MEETING
+  REVIEW
+  APPROVED
+  REJECTED
+  CONTRACTING
+  ACTIVE
+  ARCHIVED
+}
+
+enum AdvertisingInterest {
+  NATIVE_ADS
+  PREMIUM_BANNERS
+  AI_SMART_ADS
+  EMOTIONAL_ADS
+  INTERACTIVE_ADS
+  HEALTHCARE_ADS
+  MARKETPLACE_RECOMMENDATIONS
+  SPONSORED_CONTENT
+  VIDEO_ADS
+}
+
+enum NewsletterTopic {
+  GENERAL
+  LEIA_WEEKLY
+  PREGNANCY
+  BABY
+  MOTHERHOOD
+  HEALTHCARE
+  ADVERTISERS
+  INVESTORS
+}
+
+enum NewsletterStatus {
+  PENDING
+  ACTIVE
+  UNSUBSCRIBED
+  BOUNCED
+  COMPLAINED
+}
+
+enum EmailProvider {
+  CONSOLE
+  RESEND
+  BREVO
+  SENDGRID
+  SMTP
+}
+
+enum EmailStatus {
+  QUEUED
+  PROCESSING
+  SENT
+  DELIVERED
+  FAILED
+  BOUNCED
+  COMPLAINED
+  CANCELLED
+}
+
+enum AdvertisingType {
+  PREMIUM_BANNER
+  NATIVE_AD
+  SPONSORED_CONTENT
+  HEALTHCARE_AD
+  VIDEO_AD
+  AI_SMART_AD
+  EMOTIONAL_AD
+  INTERACTIVE_AD
+  MARKETPLACE_RECOMMENDATION
+}
+
+enum CampaignStatus {
+  DRAFT
+  PENDING
+  ACTIVE
+  PAUSED
+  COMPLETED
+  REJECTED
+  ARCHIVED
+}
+
+enum PlacementStatus {
+  DRAFT
+  ACTIVE
+  PAUSED
+  ARCHIVED
+}
+
+enum CreativeType {
+  IMAGE
+  VIDEO
+  HTML
+  NATIVE_CARD
+  SPONSORED_ARTICLE
+  SPONSORED_VIDEO
+  INTERACTIVE
+}
+
+enum ContentStatus {
+  DRAFT
+  REVIEW
+  SCHEDULED
+  PUBLISHED
+  ARCHIVED
+}
+
+enum MediaType {
+  IMAGE
+  VIDEO
+  AUDIO
+  DOCUMENT
+  PDF
+  MEDICAL_DOCUMENT
+}
+
+enum CmsPageStatus {
+  DRAFT
+  REVIEW
+  SCHEDULED
+  PUBLISHED
+  ARCHIVED
+}
+
+enum AnalyticsEventType {
+  ARTICLE_VIEW
+  VIDEO_VIEW
+  PODCAST_PLAY
+  AD_IMPRESSION
+  AD_CLICK
+}
+
+enum PlatformEventCategory {
+  NAVIGATION
+  ENGAGEMENT
+  CONVERSION
+  CONTENT
+  ADVERTISING
+  SOCIAL
+  LOCALIZATION
+  LEIA
+  SYSTEM
+  MOBILE
+  MARKETPLACE
+  FAMILY
+  COMMUNITY
+  SUBSCRIPTION
+  HEALTHCARE
+  REFERRAL
+}
+
+enum ConversationStatus {
+  ACTIVE
+  COMPLETED
+  ARCHIVED
+  DELETED
+}
+
+enum ConversationRole {
+  USER
+  LEIA
+  SYSTEM
+  TOOL
+}
+
+enum LeiaRisk {
+  NONE
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum LeiaSafetyAction {
+  ALLOW
+  ADD_DISCLAIMER
+  SAFE_COMPLETION
+  ESCALATE
+  BLOCK
+}
+
+enum RecommendationKind {
+  ARTICLE
+  VIDEO
+  PODCAST
+  KNOWLEDGE_CATEGORY
+  HEALTHCARE_PAGE
+  COMMUNITY_PAGE
+  PREMIUM_CONTENT
+  PRODUCT
+  SERVICE
+  COMMUNITY
+  HEALTHCARE_PROVIDER
+  PREMIUM_FEATURE
+}
+
+enum FamilyMemberRole {
+  MOTHER
+  FATHER
+  PARTNER
+  GRANDPARENT
+  GUARDIAN
+  CAREGIVER
+}
+
+enum FamilyPermissionLevel {
+  OWNER
+  ADMIN
+  EDITOR
+  VIEWER
+}
+
+enum PregnancyStatus {
+  ACTIVE
+  COMPLETED
+  PAUSED
+  ARCHIVED
+}
+
+enum ChildRecordType {
+  GROWTH
+  HEALTH
+  VACCINATION
+  SLEEP
+  NUTRITION
+  MILESTONE
+  DOCUMENT
+  MEDIA
+}
+
+enum CommunityVisibility {
+  PUBLIC
+  PRIVATE
+  INVITE_ONLY
+}
+
+enum ModerationStatus {
+  ACTIVE
+  PENDING_REVIEW
+  HIDDEN
+  REMOVED
+  REJECTED
+}
+
+enum MarketplaceListingType {
+  PRODUCT
+  SERVICE
+  COURSE
+  INSURANCE
+  TRAVEL
+}
+
+enum MarketplaceListingStatus {
+  DRAFT
+  REVIEW
+  ACTIVE
+  PAUSED
+  ARCHIVED
+}
+
+enum CommerceStatus {
+  DRAFT
+  PENDING
+  CONFIRMED
+  PAID
+  FULFILLED
+  CANCELLED
+  REFUNDED
+}
+
+enum SubscriptionTier {
+  FREE
+  PREMIUM
+  FAMILY_PREMIUM
+  HEALTHCARE_PROFESSIONAL
+  BUSINESS_PARTNER
+  ADVERTISER
+  ENTERPRISE
+}
+
+enum SubscriptionStatus {
+  TRIALING
+  ACTIVE
+  PAST_DUE
+  PAUSED
+  CANCELLED
+  EXPIRED
+}
+
+enum PaymentProvider {
+  STRIPE
+  PAYPAL
+  APPLE_PAY
+  GOOGLE_PAY
+  REGIONAL
+  MANUAL
+}
+
+enum PaymentStatus {
+  CREATED
+  REQUIRES_ACTION
+  PROCESSING
+  SUCCEEDED
+  FAILED
+  CANCELLED
+  REFUNDED
+}
+
+enum AppointmentStatus {
+  REQUESTED
+  CONFIRMED
+  COMPLETED
+  CANCELLED
+  NO_SHOW
+}
+
+enum AppointmentType {
+  CLINIC
+  DOCTOR
+  TELEMEDICINE
+}
+
+enum ReferralStatus {
+  CREATED
+  CLICKED
+  REGISTERED
+  QUALIFIED
+  REWARDED
+  EXPIRED
+}
+
+enum DocumentType {
+  MEDICAL
+  ULTRASOUND
+  TEST_RESULT
+  VACCINATION
+  INSURANCE
+  CERTIFICATE
+  PHOTO
+  VIDEO
+  OTHER
+}
+
+enum HealthRecordType {
+  PREGNANCY
+  MOTHER
+  CHILD
+  GROWTH
+  VACCINATION
+  MEDICAL_HISTORY
+  ALLERGY
+  MEDICATION
+}
+
+enum CalendarEventType {
+  APPOINTMENT
+  VACCINATION
+  REMINDER
+  BIRTHDAY
+  MILESTONE
+  TASK
+  OTHER
+}
+
+enum TaskStatus {
+  OPEN
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum AutomationStatus {
+  ACTIVE
+  PAUSED
+  ARCHIVED
+}
+
+enum IntegrationProvider {
+  GOOGLE_CALENDAR
+  APPLE_CALENDAR
+  GOOGLE_DRIVE
+  APPLE_HEALTH
+  GOOGLE_FIT
+  STRIPE
+  PAYPAL
+  EMAIL
+  ANALYTICS
+  HEALTHCARE
+  CUSTOM
+}
+
+enum IntegrationStatus {
+  PENDING
+  CONNECTED
+  ERROR
+  DISCONNECTED
+}
+
+enum DomainEventStatus {
+  PENDING
+  PUBLISHED
+  FAILED
+}
+
+enum DevicePlatform {
+  WEB
+  IOS
+  ANDROID
+  TABLET
+  DESKTOP
+  UNKNOWN
+}
+
+enum ConsentStatus {
+  GRANTED
+  DENIED
+  WITHDRAWN
+}
+
+enum FamilyInvitationStatus {
+  PENDING
+  ACCEPTED
+  REJECTED
+  REVOKED
+  EXPIRED
+}
+
+enum RecommendationOutcomeType {
+  VIEWED
+  CLICKED
+  SAVED
+  DISMISSED
+  CONVERTED
+}
+
+enum ReportPeriod {
+  DAILY
+  WEEKLY
+  MONTHLY
+  QUARTERLY
+  YEARLY
+}
+
+enum ReportFormat {
+  CSV
+  EXCEL
+  PDF
+}
+
+enum ReportStatus {
+  QUEUED
+  PROCESSING
+  READY
+  FAILED
+}
+
+model User {
+  id              String     @id @default(uuid()) @db.Uuid
+  email           String?    @unique @db.VarChar(320)
+  phone           String?    @unique @db.VarChar(32)
+  passwordHash    String?    @map("password_hash")
+  status          UserStatus @default(PENDING_VERIFICATION)
+  emailVerifiedAt DateTime?  @map("email_verified_at") @db.Timestamptz(6)
+  phoneVerifiedAt DateTime?  @map("phone_verified_at") @db.Timestamptz(6)
+  lastLoginAt     DateTime?  @map("last_login_at") @db.Timestamptz(6)
+  createdAt       DateTime   @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime   @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  profile             Profile?
+  settings            UserSettings?
+  identities          AuthIdentity[]
+  sessions            Session[]
+  roles               UserRole[]
+  verificationTokens  VerificationToken[]
+  passwordResetTokens PasswordResetToken[]
+  notifications       Notification[]
+  assets              StoredAsset[]
+  auditLogs           AuditLog[]              @relation("AuditActor")
+  assignedLeads       Lead[]                  @relation("LeadAssignee")
+  authoredArticles    Article[]               @relation("ArticleAuthor")
+  authoredVideos      Video[]                 @relation("VideoAuthor")
+  authoredPodcasts    PodcastEpisode[]        @relation("PodcastAuthor")
+  analyticsEvents     PlatformEvent[]
+  leiaConversations   LeiaConversation[]
+  recommendations     LeiaRecommendation[]
+  personalization     PersonalizationProfile?
+  preferences         UserPreference?
+  security            UserSecurity?
+  devices             UserDevice[]
+  consents            UserConsent[]
+  loginHistory        LoginHistory[]
+  trustedDevices      TrustedDevice[]
+  blockedDevices      BlockedDevice[]
+
+  @@index([status, createdAt])
+  @@map("users")
+}
+
+model Profile {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @unique @map("user_id") @db.Uuid
+  displayName String?  @map("display_name") @db.VarChar(160)
+  firstName   String?  @map("first_name") @db.VarChar(100)
+  lastName    String?  @map("last_name") @db.VarChar(100)
+  avatarUrl   String?  @map("avatar_url") @db.Text
+  country     String?  @db.VarChar(2)
+  timezone    String?  @db.VarChar(100)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([country])
+  @@map("profiles")
+}
+
+model UserSettings {
+  id                  String   @id @default(uuid()) @db.Uuid
+  userId              String   @unique @map("user_id") @db.Uuid
+  language            String   @default("en") @db.VarChar(16)
+  locale              String   @default("en") @db.VarChar(32)
+  timezone            String?  @db.VarChar(100)
+  marketingEmails     Boolean  @default(false) @map("marketing_emails")
+  systemNotifications Boolean  @default(true) @map("system_notifications")
+  pushNotifications   Boolean  @default(false) @map("push_notifications")
+  preferences         Json     @default("{}")
+  createdAt           DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt           DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user                User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([language, locale])
+  @@map("user_settings")
+}
+
+model AuthIdentity {
+  id              String           @id @default(uuid()) @db.Uuid
+  userId          String           @map("user_id") @db.Uuid
+  provider        IdentityProvider
+  providerKey     String?          @map("provider_key") @db.VarChar(100)
+  providerSubject String           @map("provider_subject") @db.VarChar(320)
+  verifiedAt      DateTime?        @map("verified_at") @db.Timestamptz(6)
+  createdAt       DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  user            User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerSubject])
+  @@index([userId, provider])
+  @@index([providerKey, providerSubject])
+  @@map("auth_identities")
+}
+
+model OAuthProvider {
+  key                 String  @id @db.VarChar(100)
+  name                String  @db.VarChar(160)
+  authorizationUrl    String? @map("authorization_url") @db.Text
+  tokenUrl            String? @map("token_url") @db.Text
+  userInfoUrl         String? @map("user_info_url") @db.Text
+  scopes              String[] @default([])
+  enabled             Boolean @default(false)
+  configuration       Json    @default("{}")
+
+  @@index([enabled, name])
+  @@map("oauth_providers")
+}
+
+model Session {
+  id               String         @id @default(uuid()) @db.Uuid
+  userId           String         @map("user_id") @db.Uuid
+  refreshTokenHash String         @map("refresh_token_hash") @db.VarChar(128)
+  status           SessionStatus  @default(ACTIVE)
+  deviceId         String         @map("device_id") @db.VarChar(200)
+  deviceName       String?        @map("device_name") @db.VarChar(200)
+  devicePlatform   DevicePlatform @default(UNKNOWN) @map("device_platform")
+  browser          String?        @db.VarChar(120)
+  userAgent        String?        @map("user_agent") @db.Text
+  ipHash           String         @map("ip_hash") @db.VarChar(128)
+  country          String?        @db.VarChar(2)
+  createdAt        DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  lastSeenAt       DateTime       @default(now()) @map("last_seen_at") @db.Timestamptz(6)
+  expiresAt        DateTime       @map("expires_at") @db.Timestamptz(6)
+  revokedAt        DateTime?      @map("revoked_at") @db.Timestamptz(6)
+  rotatedFromId    String?        @map("rotated_from_id") @db.Uuid
+  rememberMe       Boolean        @default(false) @map("remember_me")
+  tokenVersion     Int            @default(1) @map("token_version")
+  user             User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, status, expiresAt])
+  @@index([expiresAt])
+  @@map("sessions")
+}
+
+model Role {
+  id          String           @id @default(uuid()) @db.Uuid
+  key         String           @unique @db.VarChar(80)
+  name        String           @db.VarChar(120)
+  description String?          @db.Text
+  system      Boolean          @default(true)
+  users       UserRole[]
+  permissions RolePermission[]
+
+  @@map("roles")
+}
+
+model Permission {
+  id          String           @id @default(uuid()) @db.Uuid
+  key         String           @unique @db.VarChar(160)
+  externalKey String?          @unique @map("external_key") @db.VarChar(160)
+  resource    String           @db.VarChar(80)
+  action      String           @db.VarChar(80)
+  description String?          @db.Text
+  roles       RolePermission[]
+  groupId     String?          @map("group_id") @db.Uuid
+  group       PermissionGroup? @relation(fields: [groupId], references: [id], onDelete: SetNull)
+
+  @@unique([resource, action])
+  @@map("permissions")
+}
+
+model PermissionGroup {
+  id          String       @id @default(uuid()) @db.Uuid
+  key         String       @unique @db.VarChar(100)
+  name        String       @db.VarChar(160)
+  description String?      @db.Text
+  permissions Permission[]
+
+  @@map("permission_groups")
+}
+
+model RolePermission {
+  roleId       String     @map("role_id") @db.Uuid
+  permissionId String     @map("permission_id") @db.Uuid
+  scope        String     @default("own") @db.VarChar(40)
+  role         Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission   Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@id([roleId, permissionId, scope])
+  @@map("role_permissions")
+}
+
+model UserRole {
+  userId    String    @map("user_id") @db.Uuid
+  roleId    String    @map("role_id") @db.Uuid
+  grantedAt DateTime  @default(now()) @map("granted_at") @db.Timestamptz(6)
+  expiresAt DateTime? @map("expires_at") @db.Timestamptz(6)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role      Role      @relation(fields: [roleId], references: [id], onDelete: Cascade)
+
+  @@id([userId, roleId])
+  @@index([roleId, expiresAt])
+  @@map("user_roles")
+}
+
+model VerificationToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @map("user_id") @db.Uuid
+  tokenHash String    @unique @map("token_hash") @db.VarChar(128)
+  expiresAt DateTime  @map("expires_at") @db.Timestamptz(6)
+  usedAt    DateTime? @map("used_at") @db.Timestamptz(6)
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+  @@map("verification_tokens")
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @map("user_id") @db.Uuid
+  tokenHash String    @unique @map("token_hash") @db.VarChar(128)
+  expiresAt DateTime  @map("expires_at") @db.Timestamptz(6)
+  usedAt    DateTime? @map("used_at") @db.Timestamptz(6)
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+  @@map("password_reset_tokens")
+}
+
+model PhoneVerificationToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @map("user_id") @db.Uuid
+  tokenHash String    @unique @map("token_hash") @db.VarChar(128)
+  expiresAt DateTime  @map("expires_at") @db.Timestamptz(6)
+  usedAt    DateTime? @map("used_at") @db.Timestamptz(6)
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([userId, expiresAt])
+  @@map("phone_verification_tokens")
+}
+
+model UserPreference {
+  id                      String   @id @default(uuid()) @db.Uuid
+  userId                  String   @unique @map("user_id") @db.Uuid
+  theme                   String   @default("system") @db.VarChar(40)
+  language                String   @default("en") @db.VarChar(16)
+  notificationPreferences Json     @default("{}") @map("notification_preferences")
+  emailPreferences        Json     @default("{}") @map("email_preferences")
+  marketingPreferences    Json     @default("{}") @map("marketing_preferences")
+  privacyPreferences      Json     @default("{}") @map("privacy_preferences")
+  version                 Int      @default(1)
+  updatedAt               DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user                    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([language, theme])
+  @@map("user_preferences")
+}
+
+model UserDevice {
+  id            String         @id @default(uuid()) @db.Uuid
+  userId        String         @map("user_id") @db.Uuid
+  deviceId      String         @map("device_id") @db.VarChar(200)
+  platform      DevicePlatform @default(UNKNOWN)
+  name          String?        @db.VarChar(200)
+  browser       String?        @db.VarChar(120)
+  pushTokenHash String?        @map("push_token_hash") @db.VarChar(128)
+  country       String?        @db.VarChar(2)
+  lastSeenAt    DateTime       @default(now()) @map("last_seen_at") @db.Timestamptz(6)
+  createdAt     DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  user          User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, deviceId])
+  @@index([userId, lastSeenAt])
+  @@map("user_devices")
+}
+
+model UserSecurity {
+  id                   String    @id @default(uuid()) @db.Uuid
+  userId               String    @unique @map("user_id") @db.Uuid
+  tokenVersion         Int       @default(1) @map("token_version")
+  twoFactorEnabled     Boolean   @default(false) @map("two_factor_enabled")
+  authenticatorSecret  String?   @map("authenticator_secret") @db.Text
+  backupCodesHash      String[]  @default([]) @map("backup_codes_hash")
+  passwordChangedAt    DateTime? @map("password_changed_at") @db.Timestamptz(6)
+  lastSecurityReviewAt DateTime? @map("last_security_review_at") @db.Timestamptz(6)
+  user                 User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_security")
+}
+
+model UserConsent {
+  id          String        @id @default(uuid()) @db.Uuid
+  userId      String        @map("user_id") @db.Uuid
+  purpose     String        @db.VarChar(160)
+  version     String        @db.VarChar(80)
+  status      ConsentStatus
+  country     String?       @db.VarChar(2)
+  locale      String        @default("en") @db.VarChar(16)
+  evidence    Json          @default("{}")
+  grantedAt   DateTime?     @map("granted_at") @db.Timestamptz(6)
+  withdrawnAt DateTime?     @map("withdrawn_at") @db.Timestamptz(6)
+  createdAt   DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, purpose, version])
+  @@index([purpose, status, createdAt])
+  @@map("user_consents")
+}
+
+model LoginHistory {
+  id            String         @id @default(uuid()) @db.Uuid
+  userId        String?        @map("user_id") @db.Uuid
+  identityHash  String         @map("identity_hash") @db.VarChar(128)
+  success       Boolean
+  deviceId      String?        @map("device_id") @db.VarChar(200)
+  platform      DevicePlatform @default(UNKNOWN)
+  browser       String?        @db.VarChar(120)
+  ipHash        String?        @map("ip_hash") @db.VarChar(128)
+  country       String?        @db.VarChar(2)
+  riskScore     Int            @default(0) @map("risk_score")
+  failureReason String?        @map("failure_reason") @db.VarChar(160)
+  createdAt     DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  user          User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([identityHash, success, createdAt])
+  @@index([country, riskScore, createdAt])
+  @@map("login_history")
+}
+
+model FailedLogin {
+  id           String   @id @default(uuid()) @db.Uuid
+  identityHash String   @map("identity_hash") @db.VarChar(128)
+  ipHash       String?  @map("ip_hash") @db.VarChar(128)
+  deviceId     String?  @map("device_id") @db.VarChar(200)
+  reason       String   @db.VarChar(160)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([identityHash, createdAt])
+  @@index([ipHash, createdAt])
+  @@map("failed_logins")
+}
+
+model TrustedDevice {
+  id         String    @id @default(uuid()) @db.Uuid
+  userId     String    @map("user_id") @db.Uuid
+  deviceId   String    @map("device_id") @db.VarChar(200)
+  name       String?   @db.VarChar(200)
+  trustedAt  DateTime  @default(now()) @map("trusted_at") @db.Timestamptz(6)
+  expiresAt  DateTime? @map("expires_at") @db.Timestamptz(6)
+  lastUsedAt DateTime  @default(now()) @map("last_used_at") @db.Timestamptz(6)
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, deviceId])
+  @@index([expiresAt])
+  @@map("trusted_devices")
+}
+
+model BlockedDevice {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String?   @map("user_id") @db.Uuid
+  deviceId  String    @map("device_id") @db.VarChar(200)
+  reason    String    @db.VarChar(200)
+  blockedBy String?   @map("blocked_by") @db.Uuid
+  expiresAt DateTime? @map("expires_at") @db.Timestamptz(6)
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User?     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([deviceId, expiresAt])
+  @@index([userId, createdAt])
+  @@map("blocked_devices")
+}
+
+model FeatureFlag {
+  key            String    @id @db.VarChar(160)
+  enabled        Boolean   @default(false)
+  environments   String[]  @default([])
+  countries      String[]  @default([])
+  locales        String[]  @default([])
+  rolloutPercent Int       @default(0) @map("rollout_percent")
+  startsAt       DateTime? @map("starts_at") @db.Timestamptz(6)
+  endsAt         DateTime? @map("ends_at") @db.Timestamptz(6)
+  updatedAt      DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("feature_flags")
+}
+
+model Notification {
+  id             String                @id @default(uuid()) @db.Uuid
+  userId         String?               @map("user_id") @db.Uuid
+  templateKey    String                @map("template_key") @db.VarChar(160)
+  locale         String                @default("en") @db.VarChar(32)
+  channels       NotificationChannel[]
+  payload        Json                  @default("{}")
+  status         NotificationStatus    @default(QUEUED)
+  scheduledAt    DateTime              @default(now()) @map("scheduled_at") @db.Timestamptz(6)
+  idempotencyKey String                @unique @map("idempotency_key") @db.VarChar(160)
+  createdAt      DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user           User?                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([status, scheduledAt])
+  @@index([userId, createdAt])
+  @@map("notifications")
+}
+
+model StoredAsset {
+  id         String      @id @default(uuid()) @db.Uuid
+  ownerId    String?     @map("owner_id") @db.Uuid
+  kind       AssetKind
+  storageKey String      @unique @map("storage_key") @db.Text
+  mimeType   String      @map("mime_type") @db.VarChar(200)
+  bytes      BigInt
+  checksum   String      @db.VarChar(128)
+  region     String      @db.VarChar(80)
+  visibility String      @default("private") @db.VarChar(40)
+  status     AssetStatus @default(PENDING)
+  metadata   Json        @default("{}")
+  createdAt  DateTime    @default(now()) @map("created_at") @db.Timestamptz(6)
+  deletedAt  DateTime?   @map("deleted_at") @db.Timestamptz(6)
+  owner      User?       @relation(fields: [ownerId], references: [id], onDelete: SetNull)
+
+  @@index([ownerId, kind, createdAt])
+  @@map("stored_assets")
+}
+
+model AuditLog {
+  id         String   @id @default(uuid()) @db.Uuid
+  actorId    String?  @map("actor_id") @db.Uuid
+  event      String   @db.VarChar(160)
+  resource   String?  @db.VarChar(160)
+  resourceId String?  @map("resource_id") @db.VarChar(160)
+  requestId  String?  @map("request_id") @db.VarChar(100)
+  ipHash     String?  @map("ip_hash") @db.VarChar(128)
+  metadata   Json     @default("{}")
+  occurredAt DateTime @default(now()) @map("occurred_at") @db.Timestamptz(6)
+  actor      User?    @relation("AuditActor", fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([actorId, occurredAt])
+  @@index([event, occurredAt])
+  @@map("audit_logs")
+}
+
+model GlobalSetting {
+  key         String   @id @db.VarChar(200)
+  category    String   @default("platform") @db.VarChar(100)
+  value       Json
+  isPublic    Boolean  @default(false) @map("is_public")
+  isSensitive Boolean  @default(false) @map("is_sensitive")
+  environment String   @default("all") @db.VarChar(40)
+  version     Int      @default(1)
+  updatedBy   String?  @map("updated_by") @db.Uuid
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([category, environment])
+  @@map("global_settings")
+}
+
+model RegionConfiguration {
+  countryCode      String   @id @map("country_code") @db.VarChar(2)
+  name             String   @db.VarChar(160)
+  defaultLanguage  String   @map("default_language") @db.VarChar(16)
+  languages        String[] @default([])
+  currency         String   @db.VarChar(3)
+  timezone         String?  @db.VarChar(100)
+  paymentProviders String[] @default([]) @map("payment_providers")
+  contentRules     Json     @default("{}") @map("content_rules")
+  advertisingRules Json     @default("{}") @map("advertising_rules")
+  partnershipRules Json     @default("{}") @map("partnership_rules")
+  active           Boolean  @default(true)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([active, defaultLanguage])
+  @@map("region_configurations")
+}
+
+model SecurityEvent {
+  id         String           @id @default(uuid()) @db.Uuid
+  type       String           @db.VarChar(160)
+  severity   SecuritySeverity @default(INFO)
+  actorId    String?          @map("actor_id") @db.Uuid
+  ipHash     String?          @map("ip_hash") @db.VarChar(128)
+  requestId  String?          @map("request_id") @db.VarChar(100)
+  metadata   Json             @default("{}")
+  resolvedAt DateTime?        @map("resolved_at") @db.Timestamptz(6)
+  createdAt  DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([type, createdAt])
+  @@index([severity, resolvedAt, createdAt])
+  @@index([actorId, createdAt])
+  @@map("security_events")
+}
+
+model JobExecution {
+  id          String            @id @default(uuid()) @db.Uuid
+  queue       String            @db.VarChar(100)
+  jobId       String            @map("job_id") @db.VarChar(160)
+  name        String            @db.VarChar(160)
+  status      OperationalStatus @default(QUEUED)
+  attempts    Int               @default(0)
+  durationMs  Int?              @map("duration_ms")
+  error       String?           @db.Text
+  metadata    Json              @default("{}")
+  startedAt   DateTime?         @map("started_at") @db.Timestamptz(6)
+  completedAt DateTime?         @map("completed_at") @db.Timestamptz(6)
+  createdAt   DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([queue, jobId])
+  @@index([queue, status, createdAt])
+  @@map("job_executions")
+}
+
+model BackupRecord {
+  id          String            @id @default(uuid()) @db.Uuid
+  type        String            @db.VarChar(80)
+  status      OperationalStatus @default(QUEUED)
+  storageKey  String?           @map("storage_key") @db.Text
+  checksum    String?           @db.VarChar(128)
+  requestedBy String?           @map("requested_by") @db.Uuid
+  metadata    Json              @default("{}")
+  startedAt   DateTime?         @map("started_at") @db.Timestamptz(6)
+  completedAt DateTime?         @map("completed_at") @db.Timestamptz(6)
+  createdAt   DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([type, status, createdAt])
+  @@map("backup_records")
+}
+
+model FormSubmission {
+  id          String     @id @default(uuid()) @db.Uuid
+  formType    FormType   @map("form_type")
+  status      FormStatus @default(NEW)
+  source      FormSource @default(WEBSITE)
+  fullName    String?    @map("full_name") @db.VarChar(200)
+  email       String?    @db.VarChar(320)
+  phone       String?    @db.VarChar(60)
+  country     String?    @db.VarChar(2)
+  language    String     @default("en") @db.VarChar(16)
+  company     String?    @db.VarChar(240)
+  role        String?    @db.VarChar(160)
+  message     String?    @db.Text
+  sourcePage  String?    @map("source_page") @db.Text
+  utmSource   String?    @map("utm_source") @db.VarChar(160)
+  utmMedium   String?    @map("utm_medium") @db.VarChar(160)
+  utmCampaign String?    @map("utm_campaign") @db.VarChar(200)
+  utmContent  String?    @map("utm_content") @db.VarChar(200)
+  utmTerm     String?    @map("utm_term") @db.VarChar(200)
+  userAgent   String?    @map("user_agent") @db.Text
+  ipAddress   String?    @map("ip_address") @db.VarChar(128)
+  deviceType  String?    @map("device_type") @db.VarChar(60)
+  browser     String?    @db.VarChar(100)
+  metadata    Json       @default("{}")
+  createdAt   DateTime   @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime   @updatedAt @map("updated_at") @db.Timestamptz(6)
+  deletedAt   DateTime?  @map("deleted_at") @db.Timestamptz(6)
+  lead        Lead?
+
+  @@index([email])
+  @@index([formType, status, createdAt])
+  @@index([country, language])
+  @@index([company])
+  @@map("form_submissions")
+}
+
+model Lead {
+  id               String                @id @default(uuid()) @db.Uuid
+  formSubmissionId String                @unique @map("form_submission_id") @db.Uuid
+  leadType         LeadType              @map("lead_type")
+  status           LeadStatus            @default(NEW)
+  source           LeadSource            @default(WEBSITE_FORM)
+  fullName         String?               @map("full_name") @db.VarChar(200)
+  email            String?               @db.VarChar(320)
+  phone            String?               @db.VarChar(60)
+  country          String?               @db.VarChar(2)
+  language         String                @default("en") @db.VarChar(16)
+  companyName      String?               @map("company_name") @db.VarChar(240)
+  role             String?               @db.VarChar(160)
+  message          String?               @db.Text
+  score            Int                   @default(0)
+  tags             String[]              @default([])
+  assignedToId     String?               @map("assigned_to_id") @db.Uuid
+  metadata         Json                  @default("{}")
+  createdAt        DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  archivedAt       DateTime?             @map("archived_at") @db.Timestamptz(6)
+  formSubmission   FormSubmission        @relation(fields: [formSubmissionId], references: [id], onDelete: Restrict)
+  assignedTo       User?                 @relation("LeadAssignee", fields: [assignedToId], references: [id], onDelete: SetNull)
+  notes            LeadNote[]
+  activities       LeadActivity[]
+  businessAccount  BusinessAccount?
+  newsletter       NewsletterSubscriber?
+
+  @@index([email])
+  @@index([leadType, status, createdAt])
+  @@index([country, language])
+  @@index([companyName])
+  @@index([score, createdAt])
+  @@map("leads")
+}
+
+model LeadNote {
+  id        String   @id @default(uuid()) @db.Uuid
+  leadId    String   @map("lead_id") @db.Uuid
+  authorId  String?  @map("author_id") @db.Uuid
+  body      String   @db.Text
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  lead      Lead     @relation(fields: [leadId], references: [id], onDelete: Cascade)
+
+  @@index([leadId, createdAt])
+  @@map("lead_notes")
+}
+
+model LeadActivity {
+  id          String           @id @default(uuid()) @db.Uuid
+  leadId      String           @map("lead_id") @db.Uuid
+  type        LeadActivityType
+  actorId     String?          @map("actor_id") @db.Uuid
+  description String?          @db.Text
+  metadata    Json             @default("{}")
+  occurredAt  DateTime         @default(now()) @map("occurred_at") @db.Timestamptz(6)
+  lead        Lead             @relation(fields: [leadId], references: [id], onDelete: Cascade)
+
+  @@index([leadId, occurredAt])
+  @@index([type, occurredAt])
+  @@map("lead_activities")
+}
+
+model BusinessAccount {
+  id                String                    @id @default(uuid()) @db.Uuid
+  leadId            String                    @unique @map("lead_id") @db.Uuid
+  companyName       String                    @map("company_name") @db.VarChar(240)
+  contactName       String?                   @map("contact_name") @db.VarChar(200)
+  email             String                    @db.VarChar(320)
+  phone             String?                   @db.VarChar(60)
+  country           String?                   @db.VarChar(2)
+  website           String?                   @db.Text
+  industry          String?                   @db.VarChar(200)
+  status            BusinessAccountStatus     @default(NEW)
+  accountType       BusinessAccountType       @map("account_type")
+  createdAt         DateTime                  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime                  @updatedAt @map("updated_at") @db.Timestamptz(6)
+  lead              Lead                      @relation(fields: [leadId], references: [id], onDelete: Restrict)
+  healthcareProfile HealthcarePartnerProfile?
+  advertiserProfile AdvertiserProfile?
+  investorProfile   InvestorProfile?
+  advertiserEntity  Advertiser?
+
+  @@index([email])
+  @@index([accountType, status, createdAt])
+  @@index([country])
+  @@index([companyName])
+  @@map("business_accounts")
+}
+
+model HealthcarePartnerProfile {
+  id                 String                @id @default(uuid()) @db.Uuid
+  businessAccountId  String                @unique @map("business_account_id") @db.Uuid
+  type               HealthcarePartnerType
+  name               String                @db.VarChar(240)
+  specialization     String?               @db.VarChar(240)
+  country            String?               @db.VarChar(2)
+  city               String?               @db.VarChar(160)
+  website            String?               @db.Text
+  email              String                @db.VarChar(320)
+  phone              String?               @db.VarChar(60)
+  verificationStatus VerificationStatus    @default(UNVERIFIED) @map("verification_status")
+  partnershipStatus  PartnershipStatus     @default(NEW) @map("partnership_status")
+  createdAt          DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  businessAccount    BusinessAccount       @relation(fields: [businessAccountId], references: [id], onDelete: Cascade)
+
+  @@index([verificationStatus, partnershipStatus, createdAt])
+  @@index([country, city])
+  @@map("healthcare_partner_profiles")
+}
+
+model AdvertiserProfile {
+  id                String                @id @default(uuid()) @db.Uuid
+  businessAccountId String                @unique @map("business_account_id") @db.Uuid
+  companyName       String                @map("company_name") @db.VarChar(240)
+  industry          String?               @db.VarChar(200)
+  country           String?               @db.VarChar(2)
+  website           String?               @db.Text
+  contactPerson     String?               @map("contact_person") @db.VarChar(200)
+  email             String                @db.VarChar(320)
+  phone             String?               @db.VarChar(60)
+  budgetRange       String?               @map("budget_range") @db.VarChar(120)
+  campaignInterest  String?               @map("campaign_interest") @db.VarChar(200)
+  preferredFormats  AdvertisingInterest[] @map("preferred_formats")
+  status            PartnershipStatus     @default(NEW)
+  createdAt         DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  businessAccount   BusinessAccount       @relation(fields: [businessAccountId], references: [id], onDelete: Cascade)
+
+  @@index([companyName])
+  @@index([status, createdAt])
+  @@index([country])
+  @@map("advertiser_profiles")
+}
+
+model InvestorProfile {
+  id                 String            @id @default(uuid()) @db.Uuid
+  businessAccountId  String            @unique @map("business_account_id") @db.Uuid
+  name               String?           @db.VarChar(200)
+  company            String            @db.VarChar(240)
+  country            String?           @db.VarChar(2)
+  email              String            @db.VarChar(320)
+  phone              String?           @db.VarChar(60)
+  investmentRange    String?           @map("investment_range") @db.VarChar(160)
+  investmentType     String?           @map("investment_type") @db.VarChar(160)
+  message            String?           @db.Text
+  status             PartnershipStatus @default(NEW)
+  documentsRequested String[]          @default([]) @map("documents_requested")
+  meetingStatus      String            @default("not-requested") @map("meeting_status") @db.VarChar(80)
+  createdAt          DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+  businessAccount    BusinessAccount   @relation(fields: [businessAccountId], references: [id], onDelete: Cascade)
+
+  @@index([company])
+  @@index([status, createdAt])
+  @@index([country])
+  @@map("investor_profiles")
+}
+
+model NewsletterSubscriber {
+  id             String            @id @default(uuid()) @db.Uuid
+  leadId         String            @unique @map("lead_id") @db.Uuid
+  email          String            @unique @db.VarChar(320)
+  language       String            @default("en") @db.VarChar(16)
+  country        String?           @db.VarChar(2)
+  topics         NewsletterTopic[]
+  source         String            @default("website") @db.VarChar(160)
+  status         NewsletterStatus  @default(PENDING)
+  verifiedAt     DateTime?         @map("verified_at") @db.Timestamptz(6)
+  unsubscribedAt DateTime?         @map("unsubscribed_at") @db.Timestamptz(6)
+  createdAt      DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+  lead           Lead              @relation(fields: [leadId], references: [id], onDelete: Restrict)
+
+  @@index([status, createdAt])
+  @@index([country, language])
+  @@map("newsletter_subscribers")
+}
+
+model EmailLog {
+  id             String        @id @default(uuid()) @db.Uuid
+  provider       EmailProvider @default(CONSOLE)
+  templateKey    String        @map("template_key") @db.VarChar(160)
+  recipientEmail String        @map("recipient_email") @db.VarChar(320)
+  recipientName  String?       @map("recipient_name") @db.VarChar(200)
+  locale         String        @default("en") @db.VarChar(16)
+  subject        String        @db.VarChar(300)
+  payload        Json          @default("{}")
+  status         EmailStatus   @default(QUEUED)
+  providerId     String?       @map("provider_id") @db.VarChar(240)
+  errorMessage   String?       @map("error_message") @db.Text
+  attempts       Int           @default(0)
+  scheduledAt    DateTime      @default(now()) @map("scheduled_at") @db.Timestamptz(6)
+  sentAt         DateTime?     @map("sent_at") @db.Timestamptz(6)
+  createdAt      DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime      @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([recipientEmail])
+  @@index([status, scheduledAt])
+  @@index([templateKey, createdAt])
+  @@map("email_logs")
+}
+
+model Advertiser {
+  id                String          @id @default(uuid()) @db.Uuid
+  businessAccountId String          @unique @map("business_account_id") @db.Uuid
+  name              String          @db.VarChar(240)
+  status            String          @default("active") @db.VarChar(60)
+  billingEmail      String?         @map("billing_email") @db.VarChar(320)
+  settings          Json            @default("{}")
+  createdAt         DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime        @updatedAt @map("updated_at") @db.Timestamptz(6)
+  businessAccount   BusinessAccount @relation(fields: [businessAccountId], references: [id], onDelete: Restrict)
+  campaigns         Campaign[]
+
+  @@index([status, createdAt])
+  @@map("advertisers")
+}
+
+model Campaign {
+  id                 String           @id @default(uuid()) @db.Uuid
+  advertiserId       String           @map("advertiser_id") @db.Uuid
+  name               String           @db.VarChar(240)
+  description        String?          @db.Text
+  campaignType       AdvertisingType  @map("campaign_type")
+  status             CampaignStatus   @default(DRAFT)
+  budget             Decimal          @db.Decimal(18, 2)
+  currency           String           @default("USD") @db.VarChar(3)
+  startDate          DateTime?        @map("start_date") @db.Timestamptz(6)
+  endDate            DateTime?        @map("end_date") @db.Timestamptz(6)
+  targetCountries    String[]         @default([]) @map("target_countries")
+  targetLanguages    String[]         @default([]) @map("target_languages")
+  targetPages        String[]         @default([]) @map("target_pages")
+  targetDevices      String[]         @default([]) @map("target_devices")
+  targetCategories   String[]         @default([]) @map("target_categories")
+  targetContentTypes String[]         @default([]) @map("target_content_types")
+  targeting          Json             @default("{}")
+  priority           Int              @default(0)
+  createdAt          DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+  advertiser         Advertiser       @relation(fields: [advertiserId], references: [id], onDelete: Restrict)
+  creatives          Creative[]
+  metrics            CampaignMetric[]
+
+  @@index([advertiserId, status, createdAt])
+  @@index([campaignType, status])
+  @@index([startDate, endDate])
+  @@map("campaigns")
+}
+
+model Placement {
+  id          String              @id @default(uuid()) @db.Uuid
+  name        String              @db.VarChar(200)
+  slug        String              @unique @db.VarChar(200)
+  description String?             @db.Text
+  page        String              @db.VarChar(200)
+  section     String?             @db.VarChar(200)
+  type        AdvertisingType
+  status      PlacementStatus     @default(DRAFT)
+  dimensions  Json                @default("{}")
+  deviceTypes String[]            @default([]) @map("device_types")
+  createdAt   DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+  creatives   CreativePlacement[]
+
+  @@index([page, section, status])
+  @@index([type, status])
+  @@map("placements")
+}
+
+model Creative {
+  id             String              @id @default(uuid()) @db.Uuid
+  campaignId     String              @map("campaign_id") @db.Uuid
+  name           String              @db.VarChar(240)
+  type           CreativeType
+  status         String              @default("draft") @db.VarChar(60)
+  assetId        String?             @map("asset_id") @db.Uuid
+  headline       String?             @db.VarChar(300)
+  body           String?             @db.Text
+  destinationUrl String?             @map("destination_url") @db.Text
+  html           String?             @db.Text
+  metadata       Json                @default("{}")
+  createdAt      DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+  campaign       Campaign            @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+  placements     CreativePlacement[]
+
+  @@index([campaignId, status, createdAt])
+  @@index([type, status])
+  @@map("creatives")
+}
+
+model CreativePlacement {
+  creativeId  String    @map("creative_id") @db.Uuid
+  placementId String    @map("placement_id") @db.Uuid
+  weight      Int       @default(100)
+  creative    Creative  @relation(fields: [creativeId], references: [id], onDelete: Cascade)
+  placement   Placement @relation(fields: [placementId], references: [id], onDelete: Cascade)
+
+  @@id([creativeId, placementId])
+  @@map("creative_placements")
+}
+
+model CampaignMetric {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  date        DateTime @db.Date
+  country     String?  @db.VarChar(2)
+  language    String?  @db.VarChar(16)
+  deviceType  String?  @map("device_type") @db.VarChar(60)
+  impressions BigInt   @default(0)
+  clicks      BigInt   @default(0)
+  conversions BigInt   @default(0)
+  spend       Decimal  @default(0) @db.Decimal(18, 4)
+  campaign    Campaign @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+
+  @@unique([campaignId, date, country, language, deviceType])
+  @@index([campaignId, date])
+  @@map("campaign_metrics")
+}
+
+model MediaAsset {
+  id          String           @id @default(uuid()) @db.Uuid
+  name        String           @db.VarChar(240)
+  slug        String           @unique @db.VarChar(240)
+  type        MediaType
+  mimeType    String           @map("mime_type") @db.VarChar(200)
+  size        BigInt
+  url         String           @db.Text
+  thumbnail   String?          @db.Text
+  alt         String?          @db.VarChar(500)
+  title       String?          @db.VarChar(300)
+  description String?          @db.Text
+  provider    String           @default("local") @db.VarChar(80)
+  storageKey  String?          @map("storage_key") @db.Text
+  metadata    Json             @default("{}")
+  createdAt   DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+  articles    Article[]        @relation("ArticleFeaturedImage")
+  videos      Video[]          @relation("VideoThumbnail")
+  podcasts    PodcastEpisode[] @relation("PodcastAudio")
+
+  @@index([type, createdAt])
+  @@map("media_assets")
+}
+
+model Category {
+  id          String            @id @default(uuid()) @db.Uuid
+  name        String            @db.VarChar(160)
+  slug        String            @unique @db.VarChar(160)
+  description String?           @db.Text
+  locale      String            @default("en") @db.VarChar(16)
+  createdAt   DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+  articles    ArticleCategory[]
+  videos      VideoCategory[]
+  podcasts    PodcastCategory[]
+
+  @@index([locale, name])
+  @@map("categories")
+}
+
+model Tag {
+  id        String       @id @default(uuid()) @db.Uuid
+  name      String       @db.VarChar(160)
+  slug      String       @unique @db.VarChar(160)
+  createdAt DateTime     @default(now()) @map("created_at") @db.Timestamptz(6)
+  articles  ArticleTag[]
+  videos    VideoTag[]
+  podcasts  PodcastTag[]
+
+  @@map("tags")
+}
+
+model SeoMetadata {
+  id              String          @id @default(uuid()) @db.Uuid
+  metaTitle       String?         @map("meta_title") @db.VarChar(300)
+  metaDescription String?         @map("meta_description") @db.VarChar(500)
+  keywords        String[]        @default([])
+  canonical       String?         @db.Text
+  openGraph       Json            @default("{}") @map("open_graph")
+  structuredData  Json            @default("{}") @map("structured_data")
+  article         Article?
+  video           Video?
+  podcast         PodcastEpisode?
+  page            CmsPage?
+
+  @@map("seo_metadata")
+}
+
+model Article {
+  id                String            @id @default(uuid()) @db.Uuid
+  title             String            @db.VarChar(300)
+  slug              String            @unique @db.VarChar(240)
+  excerpt           String?           @db.Text
+  content           String            @db.Text
+  locale            String            @default("en") @db.VarChar(16)
+  authorId          String?           @map("author_id") @db.Uuid
+  status            ContentStatus     @default(DRAFT)
+  featuredImageId   String?           @map("featured_image_id") @db.Uuid
+  seoId             String?           @unique @map("seo_id") @db.Uuid
+  featured          Boolean           @default(false)
+  sponsored         Boolean           @default(false)
+  sponsorLabel      String?           @map("sponsor_label") @db.VarChar(240)
+  relatedArticleIds String[]          @default([]) @map("related_article_ids")
+  scheduledAt       DateTime?         @map("scheduled_at") @db.Timestamptz(6)
+  publishedAt       DateTime?         @map("published_at") @db.Timestamptz(6)
+  createdAt         DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+  author            User?             @relation("ArticleAuthor", fields: [authorId], references: [id], onDelete: SetNull)
+  featuredImage     MediaAsset?       @relation("ArticleFeaturedImage", fields: [featuredImageId], references: [id], onDelete: SetNull)
+  seo               SeoMetadata?      @relation(fields: [seoId], references: [id], onDelete: SetNull)
+  categories        ArticleCategory[]
+  tags              ArticleTag[]
+
+  @@index([status, publishedAt])
+  @@index([authorId, createdAt])
+  @@index([locale, status])
+  @@map("articles")
+}
+
+model Video {
+  id              String          @id @default(uuid()) @db.Uuid
+  title           String          @db.VarChar(300)
+  slug            String          @unique @db.VarChar(240)
+  description     String?         @db.Text
+  locale          String          @default("en") @db.VarChar(16)
+  authorId        String?         @map("author_id") @db.Uuid
+  status          ContentStatus   @default(DRAFT)
+  thumbnailId     String?         @map("thumbnail_id") @db.Uuid
+  seoId           String?         @unique @map("seo_id") @db.Uuid
+  externalUrl     String?         @map("external_url") @db.Text
+  provider        String          @default("internal") @db.VarChar(80)
+  externalId      String?         @map("external_id") @db.VarChar(240)
+  durationSeconds Int?            @map("duration_seconds")
+  featured        Boolean         @default(false)
+  scheduledAt     DateTime?       @map("scheduled_at") @db.Timestamptz(6)
+  publishedAt     DateTime?       @map("published_at") @db.Timestamptz(6)
+  createdAt       DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime        @updatedAt @map("updated_at") @db.Timestamptz(6)
+  author          User?           @relation("VideoAuthor", fields: [authorId], references: [id], onDelete: SetNull)
+  thumbnail       MediaAsset?     @relation("VideoThumbnail", fields: [thumbnailId], references: [id], onDelete: SetNull)
+  seo             SeoMetadata?    @relation(fields: [seoId], references: [id], onDelete: SetNull)
+  categories      VideoCategory[]
+  tags            VideoTag[]
+
+  @@index([status, publishedAt])
+  @@index([locale, status])
+  @@index([provider, externalId])
+  @@map("videos")
+}
+
+model PodcastEpisode {
+  id              String            @id @default(uuid()) @db.Uuid
+  title           String            @db.VarChar(300)
+  slug            String            @unique @db.VarChar(240)
+  description     String?           @db.Text
+  locale          String            @default("en") @db.VarChar(16)
+  authorId        String?           @map("author_id") @db.Uuid
+  status          ContentStatus     @default(DRAFT)
+  audioAssetId    String?           @map("audio_asset_id") @db.Uuid
+  seoId           String?           @unique @map("seo_id") @db.Uuid
+  episodeNumber   Int?              @map("episode_number")
+  seasonNumber    Int?              @map("season_number")
+  durationSeconds Int?              @map("duration_seconds")
+  featured        Boolean           @default(false)
+  scheduledAt     DateTime?         @map("scheduled_at") @db.Timestamptz(6)
+  publishedAt     DateTime?         @map("published_at") @db.Timestamptz(6)
+  createdAt       DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+  author          User?             @relation("PodcastAuthor", fields: [authorId], references: [id], onDelete: SetNull)
+  audioAsset      MediaAsset?       @relation("PodcastAudio", fields: [audioAssetId], references: [id], onDelete: SetNull)
+  seo             SeoMetadata?      @relation(fields: [seoId], references: [id], onDelete: SetNull)
+  categories      PodcastCategory[]
+  tags            PodcastTag[]
+
+  @@index([status, publishedAt])
+  @@index([locale, status])
+  @@map("podcast_episodes")
+}
+
+model CmsPage {
+  id          String        @id @default(uuid()) @db.Uuid
+  name        String        @db.VarChar(240)
+  slug        String        @unique @db.VarChar(240)
+  locale      String        @default("en") @db.VarChar(16)
+  status      CmsPageStatus @default(DRAFT)
+  sections    Json          @default("[]")
+  seoId       String?       @unique @map("seo_id") @db.Uuid
+  scheduledAt DateTime?     @map("scheduled_at") @db.Timestamptz(6)
+  publishedAt DateTime?     @map("published_at") @db.Timestamptz(6)
+  createdAt   DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime      @updatedAt @map("updated_at") @db.Timestamptz(6)
+  seo         SeoMetadata?  @relation(fields: [seoId], references: [id], onDelete: SetNull)
+
+  @@index([locale, status, publishedAt])
+  @@map("cms_pages")
+}
+
+model FaqItem {
+  id        String        @id @default(uuid()) @db.Uuid
+  question  String        @db.Text
+  answer    String        @db.Text
+  category  String?       @db.VarChar(160)
+  locale    String        @default("en") @db.VarChar(16)
+  status    ContentStatus @default(DRAFT)
+  sortOrder Int           @default(0) @map("sort_order")
+  createdAt DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime      @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([locale, status, sortOrder])
+  @@map("faq_items")
+}
+
+model ContentRevision {
+  id         String   @id @default(uuid()) @db.Uuid
+  entityType String   @map("entity_type") @db.VarChar(80)
+  entityId   String   @map("entity_id") @db.Uuid
+  version    Int
+  payload    Json
+  locale     String   @default("en") @db.VarChar(16)
+  autosave   Boolean  @default(false)
+  createdBy  String?  @map("created_by") @db.Uuid
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([entityType, entityId, version])
+  @@index([entityType, entityId, createdAt])
+  @@map("content_revisions")
+}
+
+model ContentLock {
+  id         String   @id @default(uuid()) @db.Uuid
+  entityType String   @map("entity_type") @db.VarChar(80)
+  entityId   String   @map("entity_id") @db.Uuid
+  ownerId    String   @map("owner_id") @db.Uuid
+  expiresAt  DateTime @map("expires_at") @db.Timestamptz(6)
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt  DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@unique([entityType, entityId])
+  @@index([expiresAt])
+  @@map("content_locks")
+}
+
+model ArticleCategory {
+  articleId  String   @map("article_id") @db.Uuid
+  categoryId String   @map("category_id") @db.Uuid
+  article    Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, categoryId])
+  @@index([categoryId])
+  @@map("article_categories")
+}
+
+model ArticleTag {
+  articleId String  @map("article_id") @db.Uuid
+  tagId     String  @map("tag_id") @db.Uuid
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  tag       Tag     @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, tagId])
+  @@index([tagId])
+  @@map("article_tags")
+}
+
+model VideoCategory {
+  videoId    String   @map("video_id") @db.Uuid
+  categoryId String   @map("category_id") @db.Uuid
+  video      Video    @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([videoId, categoryId])
+  @@index([categoryId])
+  @@map("video_categories")
+}
+
+model VideoTag {
+  videoId String @map("video_id") @db.Uuid
+  tagId   String @map("tag_id") @db.Uuid
+  video   Video  @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  tag     Tag    @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([videoId, tagId])
+  @@index([tagId])
+  @@map("video_tags")
+}
+
+model PodcastCategory {
+  podcastId  String         @map("podcast_id") @db.Uuid
+  categoryId String         @map("category_id") @db.Uuid
+  podcast    PodcastEpisode @relation(fields: [podcastId], references: [id], onDelete: Cascade)
+  category   Category       @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([podcastId, categoryId])
+  @@index([categoryId])
+  @@map("podcast_categories")
+}
+
+model PodcastTag {
+  podcastId String         @map("podcast_id") @db.Uuid
+  tagId     String         @map("tag_id") @db.Uuid
+  podcast   PodcastEpisode @relation(fields: [podcastId], references: [id], onDelete: Cascade)
+  tag       Tag            @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([podcastId, tagId])
+  @@index([tagId])
+  @@map("podcast_tags")
+}
+
+model ContentMetric {
+  id         String             @id @default(uuid()) @db.Uuid
+  eventType  AnalyticsEventType @map("event_type")
+  contentId  String?            @map("content_id") @db.Uuid
+  campaignId String?            @map("campaign_id") @db.Uuid
+  country    String?            @db.VarChar(2)
+  language   String?            @db.VarChar(16)
+  deviceType String?            @map("device_type") @db.VarChar(60)
+  occurredAt DateTime           @default(now()) @map("occurred_at") @db.Timestamptz(6)
+  metadata   Json               @default("{}")
+
+  @@index([eventType, occurredAt])
+  @@index([contentId, eventType])
+  @@index([campaignId, eventType])
+  @@map("content_metrics")
+}
+
+model PlatformEvent {
+  id          String                @id @db.Uuid
+  eventType   String                @map("event_type") @db.VarChar(160)
+  category    PlatformEventCategory
+  userId      String?               @map("user_id") @db.Uuid
+  sessionId   String                @map("session_id") @db.VarChar(200)
+  anonymousId String                @map("anonymous_id") @db.VarChar(200)
+  country     String?               @db.VarChar(2)
+  language    String                @default("en") @db.VarChar(16)
+  device      String?               @db.VarChar(80)
+  browser     String?               @db.VarChar(100)
+  os          String?               @db.VarChar(100)
+  page        String                @db.Text
+  referrer    String?               @db.Text
+  utmSource   String?               @map("utm_source") @db.VarChar(160)
+  utmMedium   String?               @map("utm_medium") @db.VarChar(160)
+  utmCampaign String?               @map("utm_campaign") @db.VarChar(200)
+  utmContent  String?               @map("utm_content") @db.VarChar(200)
+  utmTerm     String?               @map("utm_term") @db.VarChar(200)
+  metadata    Json                  @default("{}")
+  createdAt   DateTime              @map("created_at") @db.Timestamptz(6)
+  user        User?                 @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([eventType, createdAt])
+  @@index([category, createdAt])
+  @@index([country, language, createdAt])
+  @@index([page, createdAt])
+  @@index([userId, createdAt])
+  @@index([sessionId, createdAt])
+  @@index([anonymousId, createdAt])
+  @@map("platform_events")
+}
+
+model AnalyticsAggregate {
+  id           String   @id @default(uuid()) @db.Uuid
+  metric       String   @db.VarChar(160)
+  dimension    String   @db.VarChar(160)
+  valueKey     String   @map("value_key") @db.VarChar(240)
+  periodStart  DateTime @map("period_start") @db.Timestamptz(6)
+  periodEnd    DateTime @map("period_end") @db.Timestamptz(6)
+  value        Decimal  @db.Decimal(24, 6)
+  metadata     Json     @default("{}")
+  calculatedAt DateTime @default(now()) @map("calculated_at") @db.Timestamptz(6)
+
+  @@unique([metric, dimension, valueKey, periodStart, periodEnd])
+  @@index([metric, periodStart])
+  @@map("analytics_aggregates")
+}
+
+model FunnelDefinition {
+  id        String           @id @default(uuid()) @db.Uuid
+  name      String           @db.VarChar(240)
+  slug      String           @unique @db.VarChar(200)
+  steps     Json
+  active    Boolean          @default(true)
+  createdAt DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+  snapshots FunnelSnapshot[]
+
+  @@map("funnel_definitions")
+}
+
+model FunnelSnapshot {
+  id           String           @id @default(uuid()) @db.Uuid
+  funnelId     String           @map("funnel_id") @db.Uuid
+  periodStart  DateTime         @map("period_start") @db.Timestamptz(6)
+  periodEnd    DateTime         @map("period_end") @db.Timestamptz(6)
+  country      String?          @db.VarChar(2)
+  language     String?          @db.VarChar(16)
+  steps        Json
+  calculatedAt DateTime         @default(now()) @map("calculated_at") @db.Timestamptz(6)
+  funnel       FunnelDefinition @relation(fields: [funnelId], references: [id], onDelete: Cascade)
+
+  @@index([funnelId, periodStart])
+  @@map("funnel_snapshots")
+}
+
+model GeneratedReport {
+  id          String       @id @default(uuid()) @db.Uuid
+  name        String       @db.VarChar(240)
+  period      ReportPeriod
+  format      ReportFormat
+  status      ReportStatus @default(QUEUED)
+  filters     Json         @default("{}")
+  storageKey  String?      @map("storage_key") @db.Text
+  requestedBy String?      @map("requested_by") @db.Uuid
+  error       String?      @db.Text
+  createdAt   DateTime     @default(now()) @map("created_at") @db.Timestamptz(6)
+  completedAt DateTime?    @map("completed_at") @db.Timestamptz(6)
+
+  @@index([status, createdAt])
+  @@map("generated_reports")
+}
+
+model LeiaConversation {
+  id            String                 @id @default(uuid()) @db.Uuid
+  userId        String?                @map("user_id") @db.Uuid
+  sessionId     String                 @map("session_id") @db.VarChar(200)
+  anonymousId   String?                @map("anonymous_id") @db.VarChar(200)
+  language      String                 @default("en") @db.VarChar(16)
+  country       String?                @db.VarChar(2)
+  title         String?                @db.VarChar(300)
+  mode          String                 @default("text") @db.VarChar(40)
+  status        ConversationStatus     @default(ACTIVE)
+  metadata      Json                   @default("{}")
+  createdAt     DateTime               @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt     DateTime               @updatedAt @map("updated_at") @db.Timestamptz(6)
+  lastMessageAt DateTime               @default(now()) @map("last_message_at") @db.Timestamptz(6)
+  user          User?                  @relation(fields: [userId], references: [id], onDelete: SetNull)
+  messages      LeiaMessage[]
+  feedback      LeiaFeedback[]
+  safety        LeiaSafetyAssessment[]
+
+  @@index([userId, lastMessageAt])
+  @@index([sessionId, lastMessageAt])
+  @@index([country, language, createdAt])
+  @@map("leia_conversations")
+}
+
+model LeiaMessage {
+  id              String           @id @default(uuid()) @db.Uuid
+  conversationId  String           @map("conversation_id") @db.Uuid
+  role            ConversationRole
+  content         String           @db.Text
+  redactedContent String?          @map("redacted_content") @db.Text
+  language        String           @default("en") @db.VarChar(16)
+  citations       Json             @default("[]")
+  modelProvider   String?          @map("model_provider") @db.VarChar(100)
+  modelVersion    String?          @map("model_version") @db.VarChar(160)
+  latencyMs       Int?             @map("latency_ms")
+  cached          Boolean          @default(false)
+  createdAt       DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  conversation    LeiaConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+  @@map("leia_messages")
+}
+
+model LeiaSafetyAssessment {
+  id                         String           @id @default(uuid()) @db.Uuid
+  conversationId             String           @map("conversation_id") @db.Uuid
+  risk                       LeiaRisk
+  categories                 String[]         @default([])
+  action                     LeiaSafetyAction
+  medicalDisclaimerRequired  Boolean          @default(false) @map("medical_disclaimer_required")
+  emergencyResourcesRequired Boolean          @default(false) @map("emergency_resources_required")
+  reasons                    Json             @default("[]")
+  modelVersion               String           @default("rules-v1") @map("model_version") @db.VarChar(100)
+  createdAt                  DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  conversation               LeiaConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([risk, createdAt])
+  @@map("leia_safety_assessments")
+}
+
+model LeiaFeedback {
+  id             String           @id @default(uuid()) @db.Uuid
+  conversationId String           @map("conversation_id") @db.Uuid
+  messageId      String?          @map("message_id") @db.Uuid
+  rating         Int?
+  helpful        Boolean?
+  comment        String?          @db.Text
+  createdAt      DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  conversation   LeiaConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+  @@map("leia_feedback")
+}
+
+model LeiaRecommendation {
+  id           String                      @id @default(uuid()) @db.Uuid
+  userId       String?                     @map("user_id") @db.Uuid
+  anonymousId  String?                     @map("anonymous_id") @db.VarChar(200)
+  kind         RecommendationKind
+  targetId     String                      @map("target_id") @db.VarChar(240)
+  targetUrl    String                      @map("target_url") @db.Text
+  title        String                      @db.VarChar(300)
+  reason       String                      @db.Text
+  score        Decimal                     @db.Decimal(5, 4)
+  language     String                      @default("en") @db.VarChar(16)
+  modelVersion String                      @default("rules-v1") @map("model_version") @db.VarChar(100)
+  generatedAt  DateTime                    @default(now()) @map("generated_at") @db.Timestamptz(6)
+  expiresAt    DateTime                    @map("expires_at") @db.Timestamptz(6)
+  user         User?                       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  outcomes     LeiaRecommendationOutcome[]
+
+  @@index([userId, generatedAt])
+  @@index([anonymousId, generatedAt])
+  @@map("leia_recommendations")
+}
+
+model LeiaRecommendationOutcome {
+  id               String                    @id @default(uuid()) @db.Uuid
+  recommendationId String                    @map("recommendation_id") @db.Uuid
+  outcome          RecommendationOutcomeType
+  createdAt        DateTime                  @default(now()) @map("created_at") @db.Timestamptz(6)
+  recommendation   LeiaRecommendation        @relation(fields: [recommendationId], references: [id], onDelete: Cascade)
+
+  @@index([recommendationId, createdAt])
+  @@map("leia_recommendation_outcomes")
+}
+
+model LeiaKnowledgeSource {
+  id            String    @id @default(uuid()) @db.Uuid
+  category      String    @db.VarChar(160)
+  language      String    @default("en") @db.VarChar(16)
+  title         String    @db.VarChar(300)
+  sourceType    String    @map("source_type") @db.VarChar(100)
+  canonicalUrl  String?   @map("canonical_url") @db.Text
+  evidenceLevel String    @default("editorial") @map("evidence_level") @db.VarChar(80)
+  status        String    @default("draft") @db.VarChar(60)
+  reviewedAt    DateTime? @map("reviewed_at") @db.Timestamptz(6)
+  nextReviewAt  DateTime? @map("next_review_at") @db.Timestamptz(6)
+  checksum      String    @db.VarChar(128)
+  content       String    @db.Text
+  metadata      Json      @default("{}")
+  createdAt     DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt     DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([category, language, status])
+  @@index([status, nextReviewAt])
+  @@map("leia_knowledge_sources")
+}
+
+model PersonalizationProfile {
+  id                  String   @id @default(uuid()) @db.Uuid
+  userId              String   @unique @map("user_id") @db.Uuid
+  language            String   @default("en") @db.VarChar(16)
+  country             String?  @db.VarChar(2)
+  preferredTopics     String[] @default([]) @map("preferred_topics")
+  visitedPages        String[] @default([]) @map("visited_pages")
+  readArticles        String[] @default([]) @map("read_articles")
+  watchedVideos       String[] @default([]) @map("watched_videos")
+  newsletterInterests String[] @default([]) @map("newsletter_interests")
+  consentVersion      String   @map("consent_version") @db.VarChar(80)
+  updatedAt           DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user                User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("personalization_profiles")
+}
+
+model LeiaMemory {
+  id             String    @id @default(uuid()) @db.Uuid
+  userId         String?   @map("user_id") @db.Uuid
+  anonymousId    String?   @map("anonymous_id") @db.VarChar(200)
+  kind           String    @db.VarChar(100)
+  encryptedValue String    @map("encrypted_value") @db.Text
+  confidence     Decimal   @default(1) @db.Decimal(5, 4)
+  source         String    @db.VarChar(160)
+  consentVersion String    @map("consent_version") @db.VarChar(80)
+  createdAt      DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+  expiresAt      DateTime? @map("expires_at") @db.Timestamptz(6)
+  deletedAt      DateTime? @map("deleted_at") @db.Timestamptz(6)
+
+  @@index([userId, kind])
+  @@index([anonymousId, kind])
+  @@map("leia_memories")
+}
+
+model Family {
+  id              String                @id @default(uuid()) @db.Uuid
+  name            String                @db.VarChar(200)
+  country         String?               @db.VarChar(2)
+  language        String                @default("en") @db.VarChar(16)
+  timezone        String?               @db.VarChar(100)
+  settings        Json                  @default("{}")
+  notificationSet Json                  @default("{}") @map("notification_settings")
+  createdAt       DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  members         FamilyMember[]
+  children        ChildProfile[]
+  pregnancies     PregnancyProfile[]
+  timeline        FamilyTimelineEvent[]
+  appointments    Appointment[]
+
+  @@index([country, language])
+  @@map("families")
+}
+
+model FamilyMember {
+  id          String                @id @default(uuid()) @db.Uuid
+  familyId    String                @map("family_id") @db.Uuid
+  userId      String                @map("user_id") @db.Uuid
+  role        FamilyMemberRole
+  permission  FamilyPermissionLevel @default(VIEWER)
+  displayName String?               @map("display_name") @db.VarChar(160)
+  invitedBy   String?               @map("invited_by") @db.Uuid
+  joinedAt    DateTime              @default(now()) @map("joined_at") @db.Timestamptz(6)
+  family      Family                @relation(fields: [familyId], references: [id], onDelete: Cascade)
+
+  @@unique([familyId, userId])
+  @@index([userId, joinedAt])
+  @@map("family_members")
+}
+
+model FamilyInvitation {
+  id           String                 @id @default(uuid()) @db.Uuid
+  familyId     String                 @map("family_id") @db.Uuid
+  invitedBy    String                 @map("invited_by") @db.Uuid
+  email        String?                @db.VarChar(320)
+  phone        String?                @db.VarChar(32)
+  targetUserId String?                @map("target_user_id") @db.Uuid
+  role         FamilyMemberRole
+  permission   FamilyPermissionLevel  @default(VIEWER)
+  tokenHash    String                 @unique @map("token_hash") @db.VarChar(128)
+  status       FamilyInvitationStatus @default(PENDING)
+  expiresAt    DateTime               @map("expires_at") @db.Timestamptz(6)
+  respondedAt  DateTime?              @map("responded_at") @db.Timestamptz(6)
+  createdAt    DateTime               @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([familyId, status, createdAt])
+  @@index([targetUserId, status])
+  @@index([email, status])
+  @@index([phone, status])
+  @@map("family_invitations")
+}
+
+model PregnancyProfile {
+  id              String          @id @default(uuid()) @db.Uuid
+  familyId        String          @map("family_id") @db.Uuid
+  parentUserId    String?         @map("parent_user_id") @db.Uuid
+  dueDate         DateTime?       @map("due_date") @db.Date
+  pregnancyNumber Int?            @map("pregnancy_number")
+  status          PregnancyStatus @default(ACTIVE)
+  medicalContext  Json            @default("{}") @map("medical_context")
+  preferences     Json            @default("{}")
+  createdAt       DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime        @updatedAt @map("updated_at") @db.Timestamptz(6)
+  family          Family          @relation(fields: [familyId], references: [id], onDelete: Cascade)
+
+  @@index([familyId, status])
+  @@index([dueDate])
+  @@map("pregnancy_profiles")
+}
+
+model ChildProfile {
+  id          String        @id @default(uuid()) @db.Uuid
+  familyId    String        @map("family_id") @db.Uuid
+  displayName String        @map("display_name") @db.VarChar(160)
+  birthDate   DateTime?     @map("birth_date") @db.Date
+  gender      String?       @db.VarChar(40)
+  avatarUrl   String?       @map("avatar_url") @db.Text
+  metadata    Json          @default("{}")
+  createdAt   DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime      @updatedAt @map("updated_at") @db.Timestamptz(6)
+  family      Family        @relation(fields: [familyId], references: [id], onDelete: Cascade)
+  records     ChildRecord[]
+
+  @@index([familyId, birthDate])
+  @@map("child_profiles")
+}
+
+model ChildRecord {
+  id         String          @id @default(uuid()) @db.Uuid
+  childId    String          @map("child_id") @db.Uuid
+  type       ChildRecordType
+  occurredAt DateTime        @map("occurred_at") @db.Timestamptz(6)
+  title      String?         @db.VarChar(240)
+  value      Json
+  source     String?         @db.VarChar(120)
+  assetId    String?         @map("asset_id") @db.Uuid
+  private    Boolean         @default(true)
+  createdBy  String?         @map("created_by") @db.Uuid
+  createdAt  DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  child      ChildProfile    @relation(fields: [childId], references: [id], onDelete: Cascade)
+
+  @@index([childId, type, occurredAt])
+  @@map("child_records")
+}
+
+model FamilyTimelineEvent {
+  id          String   @id @default(uuid()) @db.Uuid
+  familyId    String   @map("family_id") @db.Uuid
+  actorId     String?  @map("actor_id") @db.Uuid
+  eventType   String   @map("event_type") @db.VarChar(120)
+  title       String   @db.VarChar(240)
+  description String?  @db.Text
+  occurredAt  DateTime @map("occurred_at") @db.Timestamptz(6)
+  metadata    Json     @default("{}")
+  family      Family   @relation(fields: [familyId], references: [id], onDelete: Cascade)
+
+  @@index([familyId, occurredAt])
+  @@map("family_timeline_events")
+}
+
+model CommunitySpace {
+  id              String                @id @default(uuid()) @db.Uuid
+  name            String                @db.VarChar(200)
+  slug            String                @unique @db.VarChar(180)
+  description     String?               @db.Text
+  visibility      CommunityVisibility   @default(PUBLIC)
+  country         String?               @db.VarChar(2)
+  language        String                @default("en") @db.VarChar(16)
+  pregnancyStage  String?               @map("pregnancy_stage") @db.VarChar(80)
+  childAgeSegment String?               @map("child_age_segment") @db.VarChar(80)
+  createdBy       String                @map("created_by") @db.Uuid
+  status          ModerationStatus      @default(ACTIVE)
+  createdAt       DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  memberships     CommunityMembership[]
+  posts           CommunityPost[]
+
+  @@index([country, language, status])
+  @@map("community_spaces")
+}
+
+model CommunityMembership {
+  id          String         @id @default(uuid()) @db.Uuid
+  communityId String         @map("community_id") @db.Uuid
+  userId      String         @map("user_id") @db.Uuid
+  role        String         @default("member") @db.VarChar(40)
+  joinedAt    DateTime       @default(now()) @map("joined_at") @db.Timestamptz(6)
+  community   CommunitySpace @relation(fields: [communityId], references: [id], onDelete: Cascade)
+
+  @@unique([communityId, userId])
+  @@index([userId, joinedAt])
+  @@map("community_memberships")
+}
+
+model CommunityPost {
+  id          String              @id @default(uuid()) @db.Uuid
+  communityId String              @map("community_id") @db.Uuid
+  authorId    String              @map("author_id") @db.Uuid
+  topic       String?             @db.VarChar(160)
+  title       String?             @db.VarChar(300)
+  content     String              @db.Text
+  locale      String              @default("en") @db.VarChar(16)
+  status      ModerationStatus    @default(ACTIVE)
+  metadata    Json                @default("{}")
+  createdAt   DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+  community   CommunitySpace      @relation(fields: [communityId], references: [id], onDelete: Cascade)
+  comments    CommunityComment[]
+  reactions   CommunityReaction[]
+  bookmarks   CommunityBookmark[]
+  reports     CommunityReport[]
+
+  @@index([communityId, status, createdAt])
+  @@index([authorId, createdAt])
+  @@map("community_posts")
+}
+
+model CommunityComment {
+  id        String           @id @default(uuid()) @db.Uuid
+  postId    String           @map("post_id") @db.Uuid
+  authorId  String           @map("author_id") @db.Uuid
+  parentId  String?          @map("parent_id") @db.Uuid
+  content   String           @db.Text
+  status    ModerationStatus @default(ACTIVE)
+  createdAt DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  post      CommunityPost    @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@index([postId, createdAt])
+  @@map("community_comments")
+}
+
+model CommunityReaction {
+  postId    String        @map("post_id") @db.Uuid
+  userId    String        @map("user_id") @db.Uuid
+  type      String        @default("like") @db.VarChar(40)
+  createdAt DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  post      CommunityPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@id([postId, userId, type])
+  @@map("community_reactions")
+}
+
+model CommunityBookmark {
+  postId    String        @map("post_id") @db.Uuid
+  userId    String        @map("user_id") @db.Uuid
+  createdAt DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  post      CommunityPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@id([postId, userId])
+  @@index([userId, createdAt])
+  @@map("community_bookmarks")
+}
+
+model CommunityReport {
+  id         String           @id @default(uuid()) @db.Uuid
+  postId     String           @map("post_id") @db.Uuid
+  reporterId String           @map("reporter_id") @db.Uuid
+  reason     String           @db.VarChar(200)
+  details    String?          @db.Text
+  status     ModerationStatus @default(PENDING_REVIEW)
+  createdAt  DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  post       CommunityPost    @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@index([status, createdAt])
+  @@map("community_reports")
+}
+
+model MessageThread {
+  id            String               @id @default(uuid()) @db.Uuid
+  type          String               @default("private") @db.VarChar(40)
+  title         String?              @db.VarChar(240)
+  createdBy     String               @map("created_by") @db.Uuid
+  lastMessageAt DateTime             @default(now()) @map("last_message_at") @db.Timestamptz(6)
+  createdAt     DateTime             @default(now()) @map("created_at") @db.Timestamptz(6)
+  participants  MessageParticipant[]
+  messages      Message[]
+
+  @@index([lastMessageAt])
+  @@map("message_threads")
+}
+
+model MessageParticipant {
+  threadId   String        @map("thread_id") @db.Uuid
+  userId     String        @map("user_id") @db.Uuid
+  role       String        @default("member") @db.VarChar(40)
+  lastReadAt DateTime?     @map("last_read_at") @db.Timestamptz(6)
+  joinedAt   DateTime      @default(now()) @map("joined_at") @db.Timestamptz(6)
+  thread     MessageThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+
+  @@id([threadId, userId])
+  @@index([userId, joinedAt])
+  @@map("message_participants")
+}
+
+model Message {
+  id          String        @id @default(uuid()) @db.Uuid
+  threadId    String        @map("thread_id") @db.Uuid
+  senderId    String        @map("sender_id") @db.Uuid
+  content     String        @db.Text
+  attachments Json          @default("[]")
+  createdAt   DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  editedAt    DateTime?     @map("edited_at") @db.Timestamptz(6)
+  deletedAt   DateTime?     @map("deleted_at") @db.Timestamptz(6)
+  thread      MessageThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+
+  @@index([threadId, createdAt])
+  @@index([senderId, createdAt])
+  @@map("messages")
+}
+
+model MarketplaceCategory {
+  id        String               @id @default(uuid()) @db.Uuid
+  name      String               @db.VarChar(180)
+  slug      String               @unique @db.VarChar(160)
+  parentId  String?              @map("parent_id") @db.Uuid
+  locale    String               @default("en") @db.VarChar(16)
+  active    Boolean              @default(true)
+  sortOrder Int                  @default(0) @map("sort_order")
+  listings  MarketplaceListing[]
+
+  @@index([parentId, active, sortOrder])
+  @@map("marketplace_categories")
+}
+
+model MarketplaceBrand {
+  id          String               @id @default(uuid()) @db.Uuid
+  name        String               @db.VarChar(200)
+  slug        String               @unique @db.VarChar(180)
+  description String?              @db.Text
+  logoUrl     String?              @map("logo_url") @db.Text
+  verified    Boolean              @default(false)
+  metadata    Json                 @default("{}")
+  listings    MarketplaceListing[]
+
+  @@index([verified, name])
+  @@map("marketplace_brands")
+}
+
+model MarketplaceListing {
+  id                 String                   @id @default(uuid()) @db.Uuid
+  categoryId         String                   @map("category_id") @db.Uuid
+  brandId            String?                  @map("brand_id") @db.Uuid
+  sellerAccountId    String?                  @map("seller_account_id") @db.Uuid
+  type               MarketplaceListingType
+  status             MarketplaceListingStatus @default(DRAFT)
+  name               String                   @db.VarChar(300)
+  slug               String                   @unique @db.VarChar(240)
+  description        String                   @db.Text
+  price              Decimal?                 @db.Decimal(18, 2)
+  currency           String                   @default("USD") @db.VarChar(3)
+  countries          String[]                 @default([])
+  languages          String[]                 @default([])
+  featured           Boolean                  @default(false)
+  sponsored          Boolean                  @default(false)
+  sponsorLabel       String?                  @map("sponsor_label") @db.VarChar(120)
+  recommendationData Json                     @default("{}") @map("recommendation_data")
+  media              Json                     @default("[]")
+  createdAt          DateTime                 @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime                 @updatedAt @map("updated_at") @db.Timestamptz(6)
+  category           MarketplaceCategory      @relation(fields: [categoryId], references: [id])
+  brand              MarketplaceBrand?        @relation(fields: [brandId], references: [id], onDelete: SetNull)
+  orderItems         MarketplaceOrderItem[]
+  cartItems          MarketplaceCartItem[]
+
+  @@index([categoryId, status, featured])
+  @@index([countries, languages])
+  @@map("marketplace_listings")
+}
+
+model MarketplaceCart {
+  id        String                @id @default(uuid()) @db.Uuid
+  userId    String                @map("user_id") @db.Uuid
+  currency  String                @default("USD") @db.VarChar(3)
+  expiresAt DateTime?             @map("expires_at") @db.Timestamptz(6)
+  createdAt DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  items     MarketplaceCartItem[]
+
+  @@index([userId, updatedAt])
+  @@map("marketplace_carts")
+}
+
+model MarketplaceCartItem {
+  cartId    String             @map("cart_id") @db.Uuid
+  listingId String             @map("listing_id") @db.Uuid
+  quantity  Int                @default(1)
+  metadata  Json               @default("{}")
+  cart      MarketplaceCart    @relation(fields: [cartId], references: [id], onDelete: Cascade)
+  listing   MarketplaceListing @relation(fields: [listingId], references: [id])
+
+  @@id([cartId, listingId])
+  @@map("marketplace_cart_items")
+}
+
+model MarketplaceOrder {
+  id              String                 @id @default(uuid()) @db.Uuid
+  userId          String                 @map("user_id") @db.Uuid
+  status          CommerceStatus         @default(PENDING)
+  currency        String                 @default("USD") @db.VarChar(3)
+  subtotal        Decimal                @db.Decimal(18, 2)
+  total           Decimal                @db.Decimal(18, 2)
+  country         String?                @db.VarChar(2)
+  billingSnapshot Json                   @default("{}") @map("billing_snapshot")
+  createdAt       DateTime               @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime               @updatedAt @map("updated_at") @db.Timestamptz(6)
+  items           MarketplaceOrderItem[]
+  payments        PaymentTransaction[]
+
+  @@index([userId, status, createdAt])
+  @@map("marketplace_orders")
+}
+
+model MarketplaceOrderItem {
+  id        String             @id @default(uuid()) @db.Uuid
+  orderId   String             @map("order_id") @db.Uuid
+  listingId String             @map("listing_id") @db.Uuid
+  name      String             @db.VarChar(300)
+  unitPrice Decimal            @map("unit_price") @db.Decimal(18, 2)
+  quantity  Int
+  metadata  Json               @default("{}")
+  order     MarketplaceOrder   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  listing   MarketplaceListing @relation(fields: [listingId], references: [id])
+
+  @@index([orderId])
+  @@map("marketplace_order_items")
+}
+
+model SubscriptionPlan {
+  id            String           @id @default(uuid()) @db.Uuid
+  tier          SubscriptionTier @unique
+  name          String           @db.VarChar(200)
+  description   String?          @db.Text
+  priceMonthly  Decimal?         @map("price_monthly") @db.Decimal(18, 2)
+  priceAnnual   Decimal?         @map("price_annual") @db.Decimal(18, 2)
+  currency      String           @default("USD") @db.VarChar(3)
+  features      Json             @default("[]")
+  regionalPrice Json             @default("{}") @map("regional_pricing")
+  active        Boolean          @default(true)
+  subscriptions Subscription[]
+
+  @@map("subscription_plans")
+}
+
+model Subscription {
+  id                     String               @id @default(uuid()) @db.Uuid
+  userId                 String               @map("user_id") @db.Uuid
+  familyId               String?              @map("family_id") @db.Uuid
+  planId                 String               @map("plan_id") @db.Uuid
+  status                 SubscriptionStatus   @default(ACTIVE)
+  provider               PaymentProvider?
+  providerSubscriptionId String?              @map("provider_subscription_id") @db.VarChar(240)
+  currentPeriodStart     DateTime             @map("current_period_start") @db.Timestamptz(6)
+  currentPeriodEnd       DateTime             @map("current_period_end") @db.Timestamptz(6)
+  cancelAtPeriodEnd      Boolean              @default(false) @map("cancel_at_period_end")
+  metadata               Json                 @default("{}")
+  createdAt              DateTime             @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt              DateTime             @updatedAt @map("updated_at") @db.Timestamptz(6)
+  plan                   SubscriptionPlan     @relation(fields: [planId], references: [id])
+  entitlements           PremiumEntitlement[]
+  invoices               Invoice[]
+
+  @@index([userId, status, currentPeriodEnd])
+  @@index([familyId, status])
+  @@map("subscriptions")
+}
+
+model PremiumEntitlement {
+  id             String       @id @default(uuid()) @db.Uuid
+  subscriptionId String       @map("subscription_id") @db.Uuid
+  key            String       @db.VarChar(160)
+  value          Json         @default("{}")
+  startsAt       DateTime     @default(now()) @map("starts_at") @db.Timestamptz(6)
+  endsAt         DateTime?    @map("ends_at") @db.Timestamptz(6)
+  subscription   Subscription @relation(fields: [subscriptionId], references: [id], onDelete: Cascade)
+
+  @@unique([subscriptionId, key])
+  @@index([key, endsAt])
+  @@map("premium_entitlements")
+}
+
+model PaymentCustomer {
+  id                 String          @id @default(uuid()) @db.Uuid
+  userId             String          @map("user_id") @db.Uuid
+  provider           PaymentProvider
+  providerCustomerId String          @map("provider_customer_id") @db.VarChar(240)
+  country            String?         @db.VarChar(2)
+  currency           String?         @db.VarChar(3)
+  metadata           Json            @default("{}")
+  createdAt          DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([provider, providerCustomerId])
+  @@index([userId, provider])
+  @@map("payment_customers")
+}
+
+model PaymentTransaction {
+  id                String            @id @default(uuid()) @db.Uuid
+  userId            String            @map("user_id") @db.Uuid
+  orderId           String?           @map("order_id") @db.Uuid
+  subscriptionId    String?           @map("subscription_id") @db.Uuid
+  provider          PaymentProvider
+  providerPaymentId String?           @map("provider_payment_id") @db.VarChar(240)
+  status            PaymentStatus     @default(CREATED)
+  amount            Decimal           @db.Decimal(18, 2)
+  currency          String            @default("USD") @db.VarChar(3)
+  idempotencyKey    String            @unique @map("idempotency_key") @db.VarChar(200)
+  metadata          Json              @default("{}")
+  createdAt         DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+  order             MarketplaceOrder? @relation(fields: [orderId], references: [id], onDelete: SetNull)
+
+  @@index([userId, status, createdAt])
+  @@index([subscriptionId, createdAt])
+  @@map("payment_transactions")
+}
+
+model Invoice {
+  id             String         @id @default(uuid()) @db.Uuid
+  subscriptionId String?        @map("subscription_id") @db.Uuid
+  userId         String         @map("user_id") @db.Uuid
+  number         String         @unique @db.VarChar(100)
+  status         CommerceStatus @default(PENDING)
+  amount         Decimal        @db.Decimal(18, 2)
+  currency       String         @default("USD") @db.VarChar(3)
+  dueAt          DateTime?      @map("due_at") @db.Timestamptz(6)
+  paidAt         DateTime?      @map("paid_at") @db.Timestamptz(6)
+  documentUrl    String?        @map("document_url") @db.Text
+  createdAt      DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  subscription   Subscription?  @relation(fields: [subscriptionId], references: [id], onDelete: SetNull)
+
+  @@index([userId, status, createdAt])
+  @@map("invoices")
+}
+
+model Appointment {
+  id             String             @id @default(uuid()) @db.Uuid
+  familyId       String?            @map("family_id") @db.Uuid
+  childId        String?            @map("child_id") @db.Uuid
+  patientUserId  String             @map("patient_user_id") @db.Uuid
+  providerId     String             @map("provider_id") @db.VarChar(200)
+  type           AppointmentType
+  status         AppointmentStatus  @default(REQUESTED)
+  startsAt       DateTime           @map("starts_at") @db.Timestamptz(6)
+  endsAt         DateTime           @map("ends_at") @db.Timestamptz(6)
+  timezone       String             @db.VarChar(100)
+  reason         String?            @db.Text
+  reminderConfig Json               @default("{}") @map("reminder_config")
+  metadata       Json               @default("{}")
+  createdAt      DateTime           @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime           @updatedAt @map("updated_at") @db.Timestamptz(6)
+  family         Family?            @relation(fields: [familyId], references: [id], onDelete: SetNull)
+  session        HealthcareSession?
+
+  @@index([patientUserId, startsAt])
+  @@index([providerId, startsAt])
+  @@map("appointments")
+}
+
+model HealthcareSession {
+  id                  String      @id @default(uuid()) @db.Uuid
+  appointmentId       String      @unique @map("appointment_id") @db.Uuid
+  secureRoomReference String?     @map("secure_room_reference") @db.VarChar(240)
+  encryptedNotes      String?     @map("encrypted_notes") @db.Text
+  consentVersion      String      @map("consent_version") @db.VarChar(80)
+  startedAt           DateTime?   @map("started_at") @db.Timestamptz(6)
+  endedAt             DateTime?   @map("ended_at") @db.Timestamptz(6)
+  metadata            Json        @default("{}")
+  appointment         Appointment @relation(fields: [appointmentId], references: [id], onDelete: Cascade)
+
+  @@map("healthcare_sessions")
+}
+
+model Referral {
+  id          String               @id @default(uuid()) @db.Uuid
+  referrerId  String               @map("referrer_id") @db.Uuid
+  code        String               @unique @db.VarChar(80)
+  campaign    String?              @db.VarChar(160)
+  status      ReferralStatus       @default(CREATED)
+  country     String?              @db.VarChar(2)
+  clicks      Int                  @default(0)
+  conversions Int                  @default(0)
+  rewardData  Json                 @default("{}") @map("reward_data")
+  expiresAt   DateTime?            @map("expires_at") @db.Timestamptz(6)
+  createdAt   DateTime             @default(now()) @map("created_at") @db.Timestamptz(6)
+  invitations ReferralInvitation[]
+
+  @@index([referrerId, status, createdAt])
+  @@map("referrals")
+}
+
+model ReferralInvitation {
+  id            String         @id @default(uuid()) @db.Uuid
+  referralId    String         @map("referral_id") @db.Uuid
+  emailHash     String?        @map("email_hash") @db.VarChar(128)
+  invitedUserId String?        @map("invited_user_id") @db.Uuid
+  status        ReferralStatus @default(CREATED)
+  metadata      Json           @default("{}")
+  createdAt     DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  convertedAt   DateTime?      @map("converted_at") @db.Timestamptz(6)
+  referral      Referral       @relation(fields: [referralId], references: [id], onDelete: Cascade)
+
+  @@index([referralId, status])
+  @@map("referral_invitations")
+}
+
+model Achievement {
+  id          String            @id @default(uuid()) @db.Uuid
+  key         String            @unique @db.VarChar(160)
+  name        String            @db.VarChar(200)
+  description String?           @db.Text
+  category    String            @default("family") @db.VarChar(80)
+  criteria    Json              @default("{}")
+  active      Boolean           @default(true)
+  awards      UserAchievement[]
+
+  @@index([category, active])
+  @@map("achievements")
+}
+
+model UserAchievement {
+  achievementId String      @map("achievement_id") @db.Uuid
+  userId        String      @map("user_id") @db.Uuid
+  progress      Decimal     @default(0) @db.Decimal(7, 4)
+  metadata      Json        @default("{}")
+  awardedAt     DateTime?   @map("awarded_at") @db.Timestamptz(6)
+  updatedAt     DateTime    @updatedAt @map("updated_at") @db.Timestamptz(6)
+  achievement   Achievement @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+
+  @@id([achievementId, userId])
+  @@index([userId, awardedAt])
+  @@map("user_achievements")
+}
+
+model FamilyDocument {
+  id             String            @id @default(uuid()) @db.Uuid
+  familyId       String            @map("family_id") @db.Uuid
+  childId        String?           @map("child_id") @db.Uuid
+  pregnancyId    String?           @map("pregnancy_id") @db.Uuid
+  ownerUserId    String            @map("owner_user_id") @db.Uuid
+  type           DocumentType
+  title          String            @db.VarChar(300)
+  description    String?           @db.Text
+  language       String            @default("en") @db.VarChar(16)
+  country        String?           @db.VarChar(2)
+  currentVersion Int               @default(1) @map("current_version")
+  metadata       Json              @default("{}")
+  createdAt      DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+  versions       DocumentVersion[]
+
+  @@index([familyId, createdAt])
+  @@index([childId, type, createdAt])
+  @@index([country, language])
+  @@map("family_documents")
+}
+
+model DocumentVersion {
+  id         String         @id @default(uuid()) @db.Uuid
+  documentId String         @map("document_id") @db.Uuid
+  version    Int
+  assetId    String         @map("asset_id") @db.Uuid
+  checksum   String?        @db.VarChar(128)
+  mimeType   String         @map("mime_type") @db.VarChar(200)
+  bytes      BigInt
+  createdBy  String         @map("created_by") @db.Uuid
+  createdAt  DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  document   FamilyDocument @relation(fields: [documentId], references: [id], onDelete: Cascade)
+
+  @@unique([documentId, version])
+  @@index([assetId])
+  @@map("document_versions")
+}
+
+model HealthRecord {
+  id            String           @id @default(uuid()) @db.Uuid
+  familyId      String           @map("family_id") @db.Uuid
+  childId       String?          @map("child_id") @db.Uuid
+  pregnancyId   String?          @map("pregnancy_id") @db.Uuid
+  subjectUserId String?          @map("subject_user_id") @db.Uuid
+  type          HealthRecordType
+  title         String           @db.VarChar(300)
+  occurredAt    DateTime         @map("occurred_at") @db.Timestamptz(6)
+  providerId    String?          @map("provider_id") @db.Uuid
+  documentId    String?          @map("document_id") @db.Uuid
+  encryptedData String           @map("encrypted_data") @db.Text
+  createdBy     String           @map("created_by") @db.Uuid
+  createdAt     DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([familyId, type, occurredAt])
+  @@index([childId, type, occurredAt])
+  @@index([documentId])
+  @@map("health_records")
+}
+
+model HealthcareDirectoryProfile {
+  id                 String               @id @default(uuid()) @db.Uuid
+  partnerProfileId   String               @unique @map("partner_profile_id") @db.Uuid
+  slug               String               @unique @db.VarChar(220)
+  languages          String[]             @default([])
+  specializations    String[]             @default([])
+  serviceCountries   String[]             @default([]) @map("service_countries")
+  address            Json                 @default("{}")
+  ratingAverage      Decimal?             @map("rating_average") @db.Decimal(3, 2)
+  ratingCount        Int                  @default(0) @map("rating_count")
+  acceptingReferrals Boolean              @default(false) @map("accepting_referrals")
+  directoryVisible   Boolean              @default(false) @map("directory_visible")
+  recommendationData Json                 @default("{}") @map("recommendation_data")
+  createdAt          DateTime             @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime             @updatedAt @map("updated_at") @db.Timestamptz(6)
+  referrals          HealthcareReferral[]
+
+  @@index([directoryVisible, ratingAverage])
+  @@index([serviceCountries, languages])
+  @@map("healthcare_directory_profiles")
+}
+
+model HealthcareReferral {
+  id                 String                     @id @default(uuid()) @db.Uuid
+  directoryProfileId String                     @map("directory_profile_id") @db.Uuid
+  familyId           String                     @map("family_id") @db.Uuid
+  childId            String?                    @map("child_id") @db.Uuid
+  pregnancyId        String?                    @map("pregnancy_id") @db.Uuid
+  requestedBy        String                     @map("requested_by") @db.Uuid
+  type               String                     @db.VarChar(80)
+  reason             String?                    @db.Text
+  status             ReferralStatus             @default(CREATED)
+  routingData        Json                       @default("{}") @map("routing_data")
+  appointmentId      String?                    @map("appointment_id") @db.Uuid
+  createdAt          DateTime                   @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime                   @updatedAt @map("updated_at") @db.Timestamptz(6)
+  directoryProfile   HealthcareDirectoryProfile @relation(fields: [directoryProfileId], references: [id])
+
+  @@index([familyId, status, createdAt])
+  @@index([childId, createdAt])
+  @@index([appointmentId])
+  @@map("healthcare_referrals")
+}
+
+model CalendarEvent {
+  id             String            @id @default(uuid()) @db.Uuid
+  familyId       String            @map("family_id") @db.Uuid
+  childId        String?           @map("child_id") @db.Uuid
+  appointmentId  String?           @map("appointment_id") @db.Uuid
+  type           CalendarEventType
+  title          String            @db.VarChar(300)
+  description    String?           @db.Text
+  startsAt       DateTime          @map("starts_at") @db.Timestamptz(6)
+  endsAt         DateTime?         @map("ends_at") @db.Timestamptz(6)
+  timezone       String            @db.VarChar(100)
+  recurrenceRule String?           @map("recurrence_rule") @db.VarChar(500)
+  reminderRules  Json              @default("[]") @map("reminder_rules")
+  source         String            @default("manual") @db.VarChar(80)
+  createdBy      String            @map("created_by") @db.Uuid
+  createdAt      DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime          @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([familyId, startsAt])
+  @@index([childId, startsAt])
+  @@index([appointmentId])
+  @@map("calendar_events")
+}
+
+model FamilyTask {
+  id             String     @id @default(uuid()) @db.Uuid
+  familyId       String     @map("family_id") @db.Uuid
+  childId        String?    @map("child_id") @db.Uuid
+  pregnancyId    String?    @map("pregnancy_id") @db.Uuid
+  title          String     @db.VarChar(300)
+  description    String?    @db.Text
+  category       String     @db.VarChar(100)
+  status         TaskStatus @default(OPEN)
+  priority       Int        @default(0)
+  dueAt          DateTime?  @map("due_at") @db.Timestamptz(6)
+  recurrenceRule String?    @map("recurrence_rule") @db.VarChar(500)
+  assignedTo     String?    @map("assigned_to") @db.Uuid
+  createdBy      String     @map("created_by") @db.Uuid
+  completedAt    DateTime?  @map("completed_at") @db.Timestamptz(6)
+  createdAt      DateTime   @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime   @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([familyId, status, dueAt])
+  @@index([childId, status])
+  @@index([assignedTo, status, dueAt])
+  @@map("family_tasks")
+}
+
+model RewardAccount {
+  id        String              @id @default(uuid()) @db.Uuid
+  userId    String              @unique @map("user_id") @db.Uuid
+  points    BigInt              @default(0)
+  level     Int                 @default(1)
+  badges    String[]            @default([])
+  updatedAt DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+  entries   RewardTransaction[]
+
+  @@index([level, points])
+  @@map("reward_accounts")
+}
+
+model RewardTransaction {
+  id        String        @id @default(uuid()) @db.Uuid
+  accountId String        @map("account_id") @db.Uuid
+  type      String        @db.VarChar(80)
+  points    Int
+  source    String        @db.VarChar(120)
+  sourceId  String?       @map("source_id") @db.VarChar(160)
+  metadata  Json          @default("{}")
+  createdAt DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  account   RewardAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
+
+  @@index([accountId, createdAt])
+  @@map("reward_transactions")
+}
+
+model NotificationReceipt {
+  id             String    @id @default(uuid()) @db.Uuid
+  notificationId String    @map("notification_id") @db.Uuid
+  userId         String    @map("user_id") @db.Uuid
+  familyId       String?   @map("family_id") @db.Uuid
+  category       String    @default("system") @db.VarChar(80)
+  readAt         DateTime? @map("read_at") @db.Timestamptz(6)
+  archivedAt     DateTime? @map("archived_at") @db.Timestamptz(6)
+  createdAt      DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([notificationId, userId])
+  @@index([userId, readAt, createdAt])
+  @@index([familyId, createdAt])
+  @@map("notification_receipts")
+}
+
+model AutomationRule {
+  id         String           @id @default(uuid()) @db.Uuid
+  familyId   String?          @map("family_id") @db.Uuid
+  name       String           @db.VarChar(240)
+  trigger    String           @db.VarChar(160)
+  conditions Json             @default("{}")
+  actions    Json             @default("[]")
+  schedule   String?          @db.VarChar(200)
+  status     AutomationStatus @default(ACTIVE)
+  createdBy  String           @map("created_by") @db.Uuid
+  lastRunAt  DateTime?        @map("last_run_at") @db.Timestamptz(6)
+  nextRunAt  DateTime?        @map("next_run_at") @db.Timestamptz(6)
+  createdAt  DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt  DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+  runs       AutomationRun[]
+
+  @@index([familyId, status, nextRunAt])
+  @@map("automation_rules")
+}
+
+model AutomationRun {
+  id          String            @id @default(uuid()) @db.Uuid
+  ruleId      String            @map("rule_id") @db.Uuid
+  status      OperationalStatus @default(QUEUED)
+  input       Json              @default("{}")
+  output      Json              @default("{}")
+  error       String?           @db.Text
+  startedAt   DateTime?         @map("started_at") @db.Timestamptz(6)
+  completedAt DateTime?         @map("completed_at") @db.Timestamptz(6)
+  createdAt   DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  rule        AutomationRule    @relation(fields: [ruleId], references: [id], onDelete: Cascade)
+
+  @@index([ruleId, status, createdAt])
+  @@map("automation_runs")
+}
+
+model IntegrationConnection {
+  id                 String              @id @default(uuid()) @db.Uuid
+  userId             String?             @map("user_id") @db.Uuid
+  familyId           String?             @map("family_id") @db.Uuid
+  provider           IntegrationProvider
+  status             IntegrationStatus   @default(PENDING)
+  externalAccountRef String?             @map("external_account_ref") @db.VarChar(240)
+  encryptedToken     String?             @map("encrypted_token") @db.Text
+  scopes             String[]            @default([])
+  configuration      Json                @default("{}")
+  lastSyncAt         DateTime?           @map("last_sync_at") @db.Timestamptz(6)
+  createdAt          DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([userId, provider, status])
+  @@index([familyId, provider])
+  @@map("integration_connections")
+}
+
+model DomainEvent {
+  id            String            @id @default(uuid()) @db.Uuid
+  eventType     String            @map("event_type") @db.VarChar(180)
+  aggregateType String            @map("aggregate_type") @db.VarChar(120)
+  aggregateId   String            @map("aggregate_id") @db.VarChar(180)
+  payload       Json
+  metadata      Json              @default("{}")
+  status        DomainEventStatus @default(PENDING)
+  attempts      Int               @default(0)
+  occurredAt    DateTime          @default(now()) @map("occurred_at") @db.Timestamptz(6)
+  publishedAt   DateTime?         @map("published_at") @db.Timestamptz(6)
+
+  @@index([status, occurredAt])
+  @@index([aggregateType, aggregateId, occurredAt])
+  @@map("domain_events")
+}
+
+model WebhookSubscription {
+  id         String            @id @default(uuid()) @db.Uuid
+  ownerId    String            @map("owner_id") @db.Uuid
+  url        String            @db.Text
+  eventTypes String[]          @map("event_types")
+  secretHash String            @map("secret_hash") @db.VarChar(128)
+  active     Boolean           @default(true)
+  createdAt  DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  deliveries WebhookDelivery[]
+
+  @@index([ownerId, active])
+  @@map("webhook_subscriptions")
+}
+
+model WebhookDelivery {
+  id             String              @id @default(uuid()) @db.Uuid
+  subscriptionId String              @map("subscription_id") @db.Uuid
+  eventId        String              @map("event_id") @db.Uuid
+  status         OperationalStatus   @default(QUEUED)
+  attempts       Int                 @default(0)
+  responseCode   Int?                @map("response_code")
+  nextAttemptAt  DateTime?           @map("next_attempt_at") @db.Timestamptz(6)
+  createdAt      DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  subscription   WebhookSubscription @relation(fields: [subscriptionId], references: [id], onDelete: Cascade)
+
+  @@index([eventId, status])
+  @@index([status, nextAttemptAt])
+  @@map("webhook_deliveries")
+}
+
+model Language {
+  code       String   @id @db.VarChar(16)
+  name       String   @db.VarChar(120)
+  nativeName String   @map("native_name") @db.VarChar(120)
+  direction  String   @default("ltr") @db.VarChar(3)
+  active     Boolean  @default(true)
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([active, name])
+  @@map("languages")
+}
+
+model Country {
+  code       String   @id @db.VarChar(2)
+  name       String   @db.VarChar(160)
+  regionCode String?  @map("region_code") @db.VarChar(20)
+  active     Boolean  @default(true)
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([regionCode, active])
+  @@map("countries")
+}
+
+model Region {
+  code       String  @id @db.VarChar(20)
+  name       String  @db.VarChar(160)
+  parentCode String? @map("parent_code") @db.VarChar(20)
+  active     Boolean @default(true)
+
+  @@index([parentCode, active])
+  @@map("regions")
+}
+
+model Currency {
+  code       String  @id @db.VarChar(3)
+  name       String  @db.VarChar(120)
+  symbol     String  @db.VarChar(16)
+  minorUnits Int     @default(2) @map("minor_units")
+  active     Boolean @default(true)
+
+  @@index([active, name])
+  @@map("currencies")
+}
+
+model Timezone {
+  name       String  @id @db.VarChar(100)
+  utcOffset  String  @map("utc_offset") @db.VarChar(8)
+  regionCode String? @map("region_code") @db.VarChar(20)
+  active     Boolean @default(true)
+
+  @@index([regionCode, active])
+  @@map("timezones")
+}
+
+model Locale {
+  code         String   @id @db.VarChar(32)
+  languageCode String   @map("language_code") @db.VarChar(16)
+  countryCode  String?  @map("country_code") @db.VarChar(2)
+  dateFormat   String   @map("date_format") @db.VarChar(80)
+  numberFormat String   @map("number_format") @db.VarChar(80)
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([languageCode, countryCode, active])
+  @@map("locales")
+}
+
+model CountryConfiguration {
+  countryCode        String   @id @map("country_code") @db.VarChar(2)
+  defaultLanguage    String   @map("default_language") @db.VarChar(16)
+  supportedLanguages String[] @default([]) @map("supported_languages")
+  currencyCode       String   @map("currency_code") @db.VarChar(3)
+  timezone           String   @db.VarChar(100)
+  measurementSystem  String   @map("measurement_system") @db.VarChar(20)
+  dateFormat         String   @map("date_format") @db.VarChar(80)
+  numberFormat       String   @map("number_format") @db.VarChar(80)
+  phoneFormat        String   @map("phone_format") @db.VarChar(120)
+  regionCode         String   @map("region_code") @db.VarChar(20)
+  regulatoryConfig   Json     @default("{}") @map("regulatory_config")
+  updatedAt          DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([regionCode, defaultLanguage])
+  @@map("country_configurations")
+}
+
+model TranslationNamespace {
+  id           String               @id @default(uuid()) @db.Uuid
+  key          String               @unique @db.VarChar(160)
+  description  String?              @db.Text
+  translations Translation[]
+  versions     TranslationVersion[]
+
+  @@map("translation_namespaces")
+}
+
+model Translation {
+  id          String               @id @default(uuid()) @db.Uuid
+  namespaceId String               @map("namespace_id") @db.Uuid
+  key         String               @db.VarChar(300)
+  locale      String               @db.VarChar(32)
+  value       Json
+  status      String               @default("draft") @db.VarChar(40)
+  version     Int                  @default(1)
+  updatedBy   String?              @map("updated_by") @db.Uuid
+  updatedAt   DateTime             @updatedAt @map("updated_at") @db.Timestamptz(6)
+  namespace   TranslationNamespace @relation(fields: [namespaceId], references: [id], onDelete: Cascade)
+
+  @@unique([namespaceId, key, locale])
+  @@index([locale, status, updatedAt])
+  @@map("translations")
+}
+
+model TranslationVersion {
+  id          String               @id @default(uuid()) @db.Uuid
+  namespaceId String               @map("namespace_id") @db.Uuid
+  version     Int
+  locale      String               @db.VarChar(32)
+  snapshot    Json
+  publishedBy String?              @map("published_by") @db.Uuid
+  publishedAt DateTime             @default(now()) @map("published_at") @db.Timestamptz(6)
+  namespace   TranslationNamespace @relation(fields: [namespaceId], references: [id], onDelete: Cascade)
+
+  @@unique([namespaceId, version, locale])
+  @@index([locale, publishedAt])
+  @@map("translation_versions")
+}
+
+model LocalizedContent {
+  id          String   @id @default(uuid()) @db.Uuid
+  contentType String   @map("content_type") @db.VarChar(100)
+  contentId   String   @map("content_id") @db.VarChar(200)
+  field       String   @db.VarChar(120)
+  locale      String   @db.VarChar(32)
+  value       Json
+  version     Int      @default(1)
+  updatedBy   String?  @map("updated_by") @db.Uuid
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@unique([contentType, contentId, field, locale])
+  @@index([contentType, locale, updatedAt])
+  @@map("localized_content")
+}
+
+// TASK_BACKEND_09: additive commercial platform primitives. These records are
+// deliberately decoupled from the established advertising and payment models so
+// existing website and mobile integrations continue to operate unchanged.
+enum CommercialStatus {
+  PENDING
+  VERIFIED
+  REJECTED
+  BLOCKED
+  SUSPENDED
+}
+
+enum CommercialCampaignStatus {
+  DRAFT
+  PENDING_REVIEW
+  APPROVED
+  ACTIVE
+  PAUSED
+  FINISHED
+  REJECTED
+}
+
+enum BillingInterval {
+  MONTHLY
+  QUARTERLY
+  YEARLY
+  LIFETIME
+}
+
+enum BillingRecordStatus {
+  DRAFT
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+  CANCELLED
+}
+
+enum DiscountType {
+  PERCENTAGE
+  FIXED_AMOUNT
+  FREE_TRIAL
+}
+
+enum ModerationDecision {
+  APPROVED
+  REJECTED
+  CHANGES_REQUESTED
+  SUSPENDED
+  BLOCKED
+}
+
+model AdvertiserCompany {
+  id             String           @id @default(uuid()) @db.Uuid
+  advertiserId   String           @unique @map("advertiser_id") @db.Uuid
+  companyName    String           @map("company_name") @db.VarChar(240)
+  brandName      String?          @map("brand_name") @db.VarChar(240)
+  country        String?          @db.VarChar(2)
+  industry       String?          @db.VarChar(160)
+  website        String?          @db.Text
+  email          String           @db.VarChar(320)
+  phone          String?          @db.VarChar(60)
+  billingAddress Json             @default("{}") @map("billing_address")
+  taxNumber      String?          @map("tax_number") @db.VarChar(120)
+  status         CommercialStatus @default(PENDING)
+  createdAt      DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([country, status])
+  @@index([email])
+  @@map("advertiser_companies")
+}
+
+model AdvertiserSettings {
+  id           String   @id @default(uuid()) @db.Uuid
+  advertiserId String   @unique @map("advertiser_id") @db.Uuid
+  settings     Json     @default("{}")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("advertiser_settings")
+}
+
+model AdvertiserVerification {
+  id           String           @id @default(uuid()) @db.Uuid
+  advertiserId String           @map("advertiser_id") @db.Uuid
+  status       CommercialStatus @default(PENDING)
+  provider     String?          @db.VarChar(120)
+  reference    String?          @db.VarChar(240)
+  metadata     Json             @default("{}")
+  verifiedAt   DateTime?        @map("verified_at") @db.Timestamptz(6)
+  reviewedBy   String?          @map("reviewed_by") @db.Uuid
+  createdAt    DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([advertiserId, status, createdAt])
+  @@map("advertiser_verifications")
+}
+
+model AdvertiserDocument {
+  id           String   @id @default(uuid()) @db.Uuid
+  advertiserId String   @map("advertiser_id") @db.Uuid
+  type         String   @db.VarChar(100)
+  fileUrl      String   @map("file_url") @db.Text
+  status       String   @default("pending") @db.VarChar(40)
+  metadata     Json     @default("{}")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([advertiserId, type, status])
+  @@map("advertiser_documents")
+}
+
+model CampaignGroup {
+  id           String   @id @default(uuid()) @db.Uuid
+  advertiserId String   @map("advertiser_id") @db.Uuid
+  name         String   @db.VarChar(240)
+  description  String?  @db.Text
+  status       String   @default("active") @db.VarChar(40)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([advertiserId, status, createdAt])
+  @@map("campaign_groups")
+}
+
+model CampaignBudget {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @unique @map("campaign_id") @db.Uuid
+  total       Decimal  @db.Decimal(18, 2)
+  spent       Decimal  @default(0) @db.Decimal(18, 4)
+  dailyLimit  Decimal? @map("daily_limit") @db.Decimal(18, 2)
+  bidAmount   Decimal? @map("bid_amount") @db.Decimal(18, 4)
+  currency    String   @default("USD") @db.VarChar(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([campaignId])
+  @@map("campaign_budgets")
+}
+
+model CampaignTargeting {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @unique @map("campaign_id") @db.Uuid
+  criteria    Json     @default("{}")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("campaign_targeting")
+}
+
+model CampaignStatistics {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  date        DateTime @db.Date
+  impressions BigInt   @default(0)
+  clicks      BigInt   @default(0)
+  views       BigInt   @default(0)
+  conversions BigInt   @default(0)
+  reach       BigInt   @default(0)
+  frequency   Decimal  @default(0) @db.Decimal(14, 4)
+  spend       Decimal  @default(0) @db.Decimal(18, 4)
+  revenue     Decimal  @default(0) @db.Decimal(18, 4)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([campaignId, date])
+  @@index([date])
+  @@map("campaign_statistics")
+}
+
+model AdSlot {
+  id          String   @id @default(uuid()) @db.Uuid
+  placementId String?  @map("placement_id") @db.Uuid
+  key         String   @unique @db.VarChar(200)
+  placementType String @map("placement_type") @db.VarChar(80)
+  surface     String   @default("website") @db.VarChar(40)
+  dimensions  Json     @default("{}")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([surface, active])
+  @@map("ad_slots")
+}
+
+model AdInventory {
+  id          String   @id @default(uuid()) @db.Uuid
+  adSlotId    String   @map("ad_slot_id") @db.Uuid
+  date        DateTime @db.Date
+  available   BigInt   @default(0)
+  reserved    BigInt   @default(0)
+  delivered   BigInt   @default(0)
+  rateCard    Decimal? @map("rate_card") @db.Decimal(18, 4)
+  currency    String   @default("USD") @db.VarChar(3)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([adSlotId, date])
+  @@index([date])
+  @@map("ad_inventory")
+}
+
+model AudienceSegment {
+  id          String   @id @default(uuid()) @db.Uuid
+  name        String   @db.VarChar(200)
+  slug        String   @unique @db.VarChar(200)
+  description String?  @db.Text
+  criteria    Json     @default("{}")
+  estimatedReach BigInt @default(0) @map("estimated_reach")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([active, createdAt])
+  @@map("audience_segments")
+}
+
+model CampaignTarget {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  segmentId   String?  @map("segment_id") @db.Uuid
+  targetType  String   @map("target_type") @db.VarChar(80)
+  operator    String   @default("include") @db.VarChar(20)
+  value       Json
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([campaignId, targetType])
+  @@index([segmentId])
+  @@map("campaign_targets")
+}
+
+model GeoTarget {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  country     String?  @db.VarChar(2)
+  region      String?  @db.VarChar(120)
+  city        String?  @db.VarChar(160)
+  postalCodes String[] @default([]) @map("postal_codes")
+  excluded    Boolean  @default(false)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([campaignId, country])
+  @@map("geo_targets")
+}
+
+model LanguageTarget {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  language    String   @db.VarChar(16)
+  excluded    Boolean  @default(false)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([campaignId, language])
+  @@map("language_targets")
+}
+
+model BehaviorTarget {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  type        String   @db.VarChar(100)
+  criteria    Json     @default("{}")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([campaignId, type])
+  @@map("behavior_targets")
+}
+
+model AdImpression {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  userId      String?  @map("user_id") @db.Uuid
+  anonymousId String?  @map("anonymous_id") @db.VarChar(128)
+  country     String?  @db.VarChar(2)
+  language    String?  @db.VarChar(16)
+  device      String?  @db.VarChar(80)
+  placement   String?  @db.VarChar(200)
+  occurredAt  DateTime @default(now()) @map("occurred_at") @db.Timestamptz(6)
+
+  @@index([campaignId, occurredAt])
+  @@index([placement, occurredAt])
+  @@map("ad_impressions")
+}
+
+model AdClick {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  userId      String?  @map("user_id") @db.Uuid
+  anonymousId String?  @map("anonymous_id") @db.VarChar(128)
+  country     String?  @db.VarChar(2)
+  language    String?  @db.VarChar(16)
+  device      String?  @db.VarChar(80)
+  placement   String?  @db.VarChar(200)
+  occurredAt  DateTime @default(now()) @map("occurred_at") @db.Timestamptz(6)
+
+  @@index([campaignId, occurredAt])
+  @@index([placement, occurredAt])
+  @@map("ad_clicks")
+}
+
+model AdView {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  userId      String?  @map("user_id") @db.Uuid
+  anonymousId String?  @map("anonymous_id") @db.VarChar(128)
+  country     String?  @db.VarChar(2)
+  language    String?  @db.VarChar(16)
+  device      String?  @db.VarChar(80)
+  placement   String?  @db.VarChar(200)
+  durationMs  Int?     @map("duration_ms")
+  occurredAt  DateTime @default(now()) @map("occurred_at") @db.Timestamptz(6)
+
+  @@index([campaignId, occurredAt])
+  @@map("ad_views")
+}
+
+model AdConversion {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  userId      String?  @map("user_id") @db.Uuid
+  anonymousId String?  @map("anonymous_id") @db.VarChar(128)
+  country     String?  @db.VarChar(2)
+  language    String?  @db.VarChar(16)
+  device      String?  @db.VarChar(80)
+  placement   String?  @db.VarChar(200)
+  value       Decimal? @db.Decimal(18, 4)
+  currency    String?  @db.VarChar(3)
+  occurredAt  DateTime @default(now()) @map("occurred_at") @db.Timestamptz(6)
+
+  @@index([campaignId, occurredAt])
+  @@map("ad_conversions")
+}
+
+model CampaignAnalytics {
+  id          String   @id @default(uuid()) @db.Uuid
+  campaignId  String   @map("campaign_id") @db.Uuid
+  date        DateTime @db.Date
+  impressions BigInt   @default(0)
+  clicks      BigInt   @default(0)
+  conversions BigInt   @default(0)
+  cost        Decimal  @default(0) @db.Decimal(18, 4)
+  revenue     Decimal  @default(0) @db.Decimal(18, 4)
+  profit      Decimal  @default(0) @db.Decimal(18, 4)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([campaignId, date])
+  @@map("campaign_analytics")
+}
+
+model RevenueAnalytics {
+  id          String   @id @default(uuid()) @db.Uuid
+  date        DateTime @db.Date
+  country     String?  @db.VarChar(2)
+  currency    String   @default("USD") @db.VarChar(3)
+  revenue     Decimal  @default(0) @db.Decimal(18, 4)
+  cost        Decimal  @default(0) @db.Decimal(18, 4)
+  profit      Decimal  @default(0) @db.Decimal(18, 4)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([date, country])
+  @@map("revenue_analytics")
+}
+
+model AdvertiserAnalytics {
+  id           String   @id @default(uuid()) @db.Uuid
+  advertiserId String   @map("advertiser_id") @db.Uuid
+  date         DateTime @db.Date
+  spend        Decimal  @default(0) @db.Decimal(18, 4)
+  revenue      Decimal  @default(0) @db.Decimal(18, 4)
+  impressions  BigInt   @default(0)
+  clicks       BigInt   @default(0)
+  conversions  BigInt   @default(0)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([advertiserId, date])
+  @@map("advertiser_analytics")
+}
+
+model PlacementAnalytics {
+  id          String   @id @default(uuid()) @db.Uuid
+  placement   String   @db.VarChar(200)
+  date        DateTime @db.Date
+  impressions BigInt   @default(0)
+  clicks      BigInt   @default(0)
+  revenue     Decimal  @default(0) @db.Decimal(18, 4)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([placement, date])
+  @@map("placement_analytics")
+}
+
+model PricingPlan {
+  id          String   @id @default(uuid()) @db.Uuid
+  code        String   @unique @db.VarChar(120)
+  name        String   @db.VarChar(200)
+  description String?  @db.Text
+  price       Decimal  @db.Decimal(18, 2)
+  currency    String   @default("USD") @db.VarChar(3)
+  interval    BillingInterval @default(MONTHLY)
+  features    Json     @default("[]")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([active, interval])
+  @@map("pricing_plans")
+}
+
+model PricingRegion {
+  id          String   @id @default(uuid()) @db.Uuid
+  code        String   @unique @db.VarChar(80)
+  name        String   @db.VarChar(160)
+  countries   String[] @default([])
+  currency    String   @db.VarChar(3)
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("pricing_regions")
+}
+
+model PricingRule {
+  id          String   @id @default(uuid()) @db.Uuid
+  pricingPlanId String? @map("pricing_plan_id") @db.Uuid
+  regionCode  String?  @map("region_code") @db.VarChar(80)
+  ruleType    String   @map("rule_type") @db.VarChar(80)
+  adjustment  Decimal? @db.Decimal(18, 4)
+  configuration Json   @default("{}")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([pricingPlanId, active])
+  @@index([regionCode, active])
+  @@map("pricing_rules")
+}
+
+model BillingProfile {
+  id           String   @id @default(uuid()) @db.Uuid
+  advertiserId String?  @unique @map("advertiser_id") @db.Uuid
+  userId       String?  @unique @map("user_id") @db.Uuid
+  legalName    String?  @map("legal_name") @db.VarChar(240)
+  email        String   @db.VarChar(320)
+  address      Json     @default("{}")
+  taxNumber    String?  @map("tax_number") @db.VarChar(120)
+  country      String?  @db.VarChar(2)
+  currency     String   @default("USD") @db.VarChar(3)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([email])
+  @@map("billing_profiles")
+}
+
+model InvoiceItem {
+  id          String   @id @default(uuid()) @db.Uuid
+  invoiceId   String   @map("invoice_id") @db.Uuid
+  description String   @db.VarChar(300)
+  quantity    Int      @default(1)
+  unitPrice   Decimal  @map("unit_price") @db.Decimal(18, 4)
+  amount      Decimal  @db.Decimal(18, 2)
+  metadata    Json     @default("{}")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([invoiceId])
+  @@map("invoice_items")
+}
+
+model BillingTransaction {
+  id          String              @id @default(uuid()) @db.Uuid
+  invoiceId   String?             @map("invoice_id") @db.Uuid
+  advertiserId String?            @map("advertiser_id") @db.Uuid
+  type        String              @db.VarChar(80)
+  status      BillingRecordStatus @default(PENDING)
+  amount      Decimal             @db.Decimal(18, 2)
+  currency    String              @default("USD") @db.VarChar(3)
+  reference   String?             @db.VarChar(240)
+  metadata    Json                @default("{}")
+  createdAt   DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([invoiceId, createdAt])
+  @@index([advertiserId, status, createdAt])
+  @@map("billing_transactions")
+}
+
+model PaymentProviderConfig {
+  id          String   @id @default(uuid()) @db.Uuid
+  provider    String   @unique @db.VarChar(80)
+  enabled     Boolean  @default(false)
+  configuration Json   @default("{}")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("payment_provider_configs")
+}
+
+model PaymentMethod {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String?  @map("user_id") @db.Uuid
+  advertiserId String? @map("advertiser_id") @db.Uuid
+  provider    String   @db.VarChar(80)
+  type        String   @db.VarChar(80)
+  token       String?  @db.VarChar(300)
+  details     Json     @default("{}")
+  isDefault   Boolean  @default(false) @map("is_default")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([userId, provider])
+  @@index([advertiserId, provider])
+  @@map("payment_methods")
+}
+
+model PaymentSession {
+  id             String              @id @default(uuid()) @db.Uuid
+  paymentMethodId String?            @map("payment_method_id") @db.Uuid
+  invoiceId      String?             @map("invoice_id") @db.Uuid
+  userId         String?             @map("user_id") @db.Uuid
+  provider       String              @db.VarChar(80)
+  providerSessionId String?          @map("provider_session_id") @db.VarChar(240)
+  status         BillingRecordStatus @default(PENDING)
+  amount         Decimal             @db.Decimal(18, 2)
+  currency       String              @default("USD") @db.VarChar(3)
+  expiresAt      DateTime?           @map("expires_at") @db.Timestamptz(6)
+  metadata       Json                @default("{}")
+  createdAt      DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([invoiceId, status])
+  @@index([userId, createdAt])
+  @@map("payment_sessions")
+}
+
+model PaymentAttempt {
+  id              String              @id @default(uuid()) @db.Uuid
+  paymentSessionId String              @map("payment_session_id") @db.Uuid
+  provider        String              @db.VarChar(80)
+  status          BillingRecordStatus @default(PENDING)
+  errorCode       String?             @map("error_code") @db.VarChar(120)
+  errorMessage    String?             @map("error_message") @db.Text
+  providerReference String?           @map("provider_reference") @db.VarChar(240)
+  createdAt       DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([paymentSessionId, createdAt])
+  @@map("payment_attempts")
+}
+
+model PaymentHistory {
+  id          String   @id @default(uuid()) @db.Uuid
+  paymentSessionId String? @map("payment_session_id") @db.Uuid
+  eventType   String   @map("event_type") @db.VarChar(120)
+  payload     Json     @default("{}")
+  occurredAt  DateTime @default(now()) @map("occurred_at") @db.Timestamptz(6)
+
+  @@index([paymentSessionId, occurredAt])
+  @@map("payment_history")
+}
+
+model Refund {
+  id          String              @id @default(uuid()) @db.Uuid
+  paymentSessionId String?        @map("payment_session_id") @db.Uuid
+  invoiceId   String?             @map("invoice_id") @db.Uuid
+  amount      Decimal             @db.Decimal(18, 2)
+  currency    String              @default("USD") @db.VarChar(3)
+  status      BillingRecordStatus @default(PENDING)
+  reason      String?             @db.Text
+  providerReference String?       @map("provider_reference") @db.VarChar(240)
+  createdAt   DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([invoiceId, status, createdAt])
+  @@map("refunds")
+}
+
+model SubscriptionFeature {
+  id          String   @id @default(uuid()) @db.Uuid
+  key         String   @unique @db.VarChar(160)
+  name        String   @db.VarChar(200)
+  description String?  @db.Text
+  configuration Json   @default("{}")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@map("subscription_features")
+}
+
+model SubscriptionOffer {
+  id           String          @id @default(uuid()) @db.Uuid
+  subscriptionPlanId String?   @map("subscription_plan_id") @db.Uuid
+  pricingPlanId String?        @map("pricing_plan_id") @db.Uuid
+  code         String          @unique @db.VarChar(160)
+  interval     BillingInterval
+  price        Decimal         @db.Decimal(18, 2)
+  currency     String          @default("USD") @db.VarChar(3)
+  trialDays    Int             @default(0) @map("trial_days")
+  active       Boolean         @default(true)
+  metadata     Json            @default("{}")
+  createdAt    DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime        @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([subscriptionPlanId, active])
+  @@index([pricingPlanId, active])
+  @@map("subscription_offers")
+}
+
+model SubscriptionUsage {
+  id             String   @id @default(uuid()) @db.Uuid
+  subscriptionId String   @map("subscription_id") @db.Uuid
+  featureKey     String   @map("feature_key") @db.VarChar(160)
+  periodStart    DateTime @map("period_start") @db.Date
+  periodEnd      DateTime @map("period_end") @db.Date
+  used           Decimal  @default(0) @db.Decimal(18, 4)
+  limit          Decimal? @db.Decimal(18, 4)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@unique([subscriptionId, featureKey, periodStart])
+  @@map("subscription_usage")
+}
+
+model PromoCode {
+  id          String       @id @default(uuid()) @db.Uuid
+  code        String       @unique @db.VarChar(80)
+  type        DiscountType
+  value       Decimal      @db.Decimal(18, 4)
+  currency    String?      @db.VarChar(3)
+  startsAt    DateTime?    @map("starts_at") @db.Timestamptz(6)
+  endsAt      DateTime?    @map("ends_at") @db.Timestamptz(6)
+  maxRedemptions Int?      @map("max_redemptions")
+  redemptions  Int         @default(0)
+  active       Boolean     @default(true)
+  metadata     Json        @default("{}")
+  createdAt    DateTime    @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([active, startsAt, endsAt])
+  @@map("promo_codes")
+}
+
+model Coupon {
+  id          String   @id @default(uuid()) @db.Uuid
+  promoCodeId String   @map("promo_code_id") @db.Uuid
+  userId      String?  @map("user_id") @db.Uuid
+  advertiserId String? @map("advertiser_id") @db.Uuid
+  redeemedAt  DateTime? @map("redeemed_at") @db.Timestamptz(6)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([promoCodeId, redeemedAt])
+  @@map("coupons")
+}
+
+model DiscountCampaign {
+  id          String       @id @default(uuid()) @db.Uuid
+  name        String       @db.VarChar(200)
+  type        DiscountType
+  value       Decimal      @db.Decimal(18, 4)
+  startsAt    DateTime?    @map("starts_at") @db.Timestamptz(6)
+  endsAt      DateTime?    @map("ends_at") @db.Timestamptz(6)
+  configuration Json       @default("{}")
+  active      Boolean      @default(true)
+  createdAt   DateTime     @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([active, startsAt, endsAt])
+  @@map("discount_campaigns")
+}
+
+model ReferralProgram {
+  id            String   @id @default(uuid()) @db.Uuid
+  code          String   @unique @db.VarChar(80)
+  name          String   @db.VarChar(200)
+  rewardConfig  Json     @default("{}") @map("reward_config")
+  active        Boolean  @default(true)
+  startsAt      DateTime? @map("starts_at") @db.Timestamptz(6)
+  endsAt        DateTime? @map("ends_at") @db.Timestamptz(6)
+  createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@map("referral_programs")
+}
+
+model CommercialNotification {
+  id          String   @id @default(uuid()) @db.Uuid
+  recipientId String?  @map("recipient_id") @db.Uuid
+  advertiserId String? @map("advertiser_id") @db.Uuid
+  category    String   @db.VarChar(80)
+  eventType   String   @map("event_type") @db.VarChar(120)
+  payload     Json     @default("{}")
+  deliveredAt DateTime? @map("delivered_at") @db.Timestamptz(6)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([recipientId, category, createdAt])
+  @@index([advertiserId, category, createdAt])
+  @@map("commercial_notifications")
+}
+
+model CampaignReview {
+  id          String             @id @default(uuid()) @db.Uuid
+  campaignId  String             @map("campaign_id") @db.Uuid
+  reviewerId  String?            @map("reviewer_id") @db.Uuid
+  decision    ModerationDecision
+  notes       String?            @db.Text
+  createdAt   DateTime           @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([campaignId, createdAt])
+  @@map("campaign_reviews")
+}
+
+model AdvertiserReview {
+  id           String             @id @default(uuid()) @db.Uuid
+  advertiserId String             @map("advertiser_id") @db.Uuid
+  reviewerId   String?            @map("reviewer_id") @db.Uuid
+  decision     ModerationDecision
+  notes        String?            @db.Text
+  createdAt    DateTime           @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([advertiserId, createdAt])
+  @@map("advertiser_reviews")
+}
+
+model ModerationQueueItem {
+  id           String   @id @default(uuid()) @db.Uuid
+  subjectType  String   @map("subject_type") @db.VarChar(80)
+  subjectId    String   @map("subject_id") @db.Uuid
+  status       String   @default("pending") @db.VarChar(40)
+  priority     Int      @default(0)
+  assignedTo   String?  @map("assigned_to") @db.Uuid
+  metadata     Json     @default("{}")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([status, priority, createdAt])
+  @@index([subjectType, subjectId])
+  @@map("moderation_queue_items")
+}
+
+model AIAdvertisingRecommendation {
+  id           String   @id @default(uuid()) @db.Uuid
+  advertiserId String?  @map("advertiser_id") @db.Uuid
+  campaignId   String?  @map("campaign_id") @db.Uuid
+  type         String   @db.VarChar(100)
+  recommendation Json   @default("{}")
+  confidence   Decimal? @db.Decimal(5, 4)
+  status       String   @default("draft") @db.VarChar(40)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([advertiserId, status, createdAt])
+  @@index([campaignId, status])
+  @@map("ai_advertising_recommendations")
+}
+
+// TASK_BACKEND_10: inbound webhook execution records are separate from the
+// existing outbound webhook subscriptions/deliveries to preserve compatibility.
+model WebhookEvent {
+  id             String   @id @default(uuid()) @db.Uuid
+  provider       String   @db.VarChar(80)
+  providerEventId String  @map("provider_event_id") @db.VarChar(240)
+  eventType      String   @map("event_type") @db.VarChar(160)
+  payload        Json
+  status         String   @default("received") @db.VarChar(40)
+  receivedAt     DateTime @default(now()) @map("received_at") @db.Timestamptz(6)
+  processedAt    DateTime? @map("processed_at") @db.Timestamptz(6)
+
+  @@unique([provider, providerEventId])
+  @@index([provider, status, receivedAt])
+  @@map("webhook_events")
+}
+
+model WebhookLog {
+  id             String   @id @default(uuid()) @db.Uuid
+  webhookEventId String?  @map("webhook_event_id") @db.Uuid
+  level          String   @db.VarChar(20)
+  message        String   @db.Text
+  context        Json     @default("{}")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([webhookEventId, createdAt])
+  @@map("webhook_logs")
+}
+
+model WebhookSignatureValidation {
+  id             String   @id @default(uuid()) @db.Uuid
+  webhookEventId String?  @map("webhook_event_id") @db.Uuid
+  provider       String   @db.VarChar(80)
+  valid          Boolean
+  algorithm      String?  @db.VarChar(80)
+  failureReason  String?  @map("failure_reason") @db.Text
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([provider, valid, createdAt])
+  @@map("webhook_signature_validations")
+}
+
+model WebhookRetry {
+  id             String   @id @default(uuid()) @db.Uuid
+  webhookEventId String   @map("webhook_event_id") @db.Uuid
+  attempt        Int      @default(0)
+  status         String   @default("queued") @db.VarChar(40)
+  nextAttemptAt  DateTime @map("next_attempt_at") @db.Timestamptz(6)
+  errorMessage   String?  @map("error_message") @db.Text
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([status, nextAttemptAt])
+  @@index([webhookEventId, attempt])
+  @@map("webhook_retries")
+}
+
+enum IncidentSeverity {
+  P1
+  P2
+  P3
+  P4
+}
+
+enum IncidentStatus {
+  OPEN
+  INVESTIGATING
+  MITIGATED
+  RESOLVED
+  CLOSED
+}
+
+model Incident {
+  id          String           @id @default(uuid()) @db.Uuid
+  title       String           @db.VarChar(300)
+  description String?          @db.Text
+  severity    IncidentSeverity
+  status      IncidentStatus   @default(OPEN)
+  service     String?          @db.VarChar(120)
+  environment String           @default("production") @db.VarChar(40)
+  ownerId     String?          @map("owner_id") @db.Uuid
+  resolvedAt  DateTime?        @map("resolved_at") @db.Timestamptz(6)
+  createdAt   DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([status, severity, createdAt])
+  @@index([environment, service, createdAt])
+  @@map("incidents")
+}
+
+model IncidentTimeline {
+  id          String   @id @default(uuid()) @db.Uuid
+  incidentId  String   @map("incident_id") @db.Uuid
+  actorId     String?  @map("actor_id") @db.Uuid
+  event       String   @db.VarChar(160)
+  note        String?  @db.Text
+  metadata    Json     @default("{}")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([incidentId, createdAt])
+  @@map("incident_timelines")
+}
+
+model LegalDocumentRecord {
+  id          String   @id @default(uuid()) @db.Uuid
+  slug        String   @unique @db.VarChar(160)
+  status      String   @default("draft") @db.VarChar(40)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([status, updatedAt])
+  @@map("legal_document_records")
+}
+
+model LegalDocumentVersion {
+  id          String   @id @default(uuid()) @db.Uuid
+  documentId  String   @map("document_id") @db.Uuid
+  locale      String   @db.VarChar(32)
+  version     Int
+  title       String   @db.VarChar(300)
+  description String?  @db.Text
+  content     Json
+  seo         Json     @default("{}")
+  publishedAt DateTime? @map("published_at") @db.Timestamptz(6)
+  createdBy   String?  @map("created_by") @db.Uuid
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([documentId, locale, version])
+  @@index([documentId, locale, publishedAt])
+  @@map("legal_document_versions")
+}

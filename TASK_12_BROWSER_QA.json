@@ -1,0 +1,725 @@
+{
+  "engine": "Google Chrome",
+  "routes": [
+    {
+      "path": "/en",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+        "description": "Discover the future Blossom Baby family ecosystem for pregnancy, child development, maternal wellbeing, trusted knowledge, community, healthcare pathways and Leia AI.",
+        "canonical": "http://127.0.0.1:4173/en",
+        "hreflang": 27,
+        "schemas": 6
+      },
+      "timing": {
+        "domContentLoaded": 103,
+        "load": 103,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": true,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/healthcare",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Healthcare Network for Families and Providers | Blossom Baby",
+        "description": "Explore trusted health education, family observation tools and future partnerships with qualified clinics, doctors and development centers — without diagnosis or treatment promises.",
+        "canonical": "http://127.0.0.1:4173/en/healthcare",
+        "hreflang": 27,
+        "schemas": 6
+      },
+      "timing": {
+        "domContentLoaded": 67,
+        "load": 68,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": true,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/community",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Family Community and Parent Support | Blossom Baby",
+        "description": "A future family community for parent stories, honest questions, peer support, moderated learning, local groups and shared experience.",
+        "canonical": "http://127.0.0.1:4173/en/community",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 88,
+        "load": 88,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/advertisers",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Family Audience Advertising and Brand Partnerships | Blossom Baby",
+        "description": "Responsible partnership opportunities for family brands, clinics, education services, vitamins, child-development centers and useful family products.",
+        "canonical": "http://127.0.0.1:4173/en/advertisers",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 597,
+        "load": 598,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/investors",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Investor Relations and Family Technology Vision | Blossom Baby",
+        "description": "Explore the Blossom Baby vision for scalable family infrastructure combining AI, knowledge, healthcare pathways, community, media and responsible advertising.",
+        "canonical": "http://127.0.0.1:4173/en/investors",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 91,
+        "load": 92,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/knowledge",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Pregnancy, Baby and Family Knowledge Center | Blossom Baby",
+        "description": "A sourced family knowledge center for pregnancy, child development, maternal wellbeing and family life, informed by reputable open guidance and international standards.",
+        "canonical": "http://127.0.0.1:4173/en/knowledge",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 67,
+        "load": 68,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/contact",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Contact Blossom Baby | Support and Partnerships",
+        "description": "Contact Blossom Baby about family early access, healthcare partnerships, advertising, investor relations, press, privacy or general support.",
+        "canonical": "http://127.0.0.1:4173/en/contact",
+        "hreflang": 27,
+        "schemas": 5
+      },
+      "timing": {
+        "domContentLoaded": 94,
+        "load": 95,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/leia",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Leia Media Hub | Blossom Baby",
+        "description": "Meet Leia, the AI guide and voice of Blossom Baby for clear family knowledge, trusted resources, thoughtful conversations and future multimedia content.",
+        "canonical": "http://127.0.0.1:4173/en/leia",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 97,
+        "load": 97,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/leia/videos",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Leia Videos | Blossom Baby",
+        "description": "Explore the Leia video-center architecture for featured, latest, trending, searchable, and categorized family content.",
+        "canonical": "http://127.0.0.1:4173/en/leia/videos",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 96,
+        "load": 96,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/leia/shorts",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Leia Shorts | Blossom Baby",
+        "description": "A mobile-first vertical-video feed for future Leia shorts, reels, recommendations, and social video integration.",
+        "canonical": "http://127.0.0.1:4173/en/leia/shorts",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 64,
+        "load": 65,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/leia/podcast",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Leia Podcast | Blossom Baby",
+        "description": "The Leia podcast center for future episodes, categories, search, audio playback, and podcast-platform distribution.",
+        "canonical": "http://127.0.0.1:4173/en/leia/podcast",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 596,
+        "load": 597,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/leia/articles",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Leia Knowledge Library and Articles | Blossom Baby",
+        "description": "A multilingual Leia article library covering pregnancy, baby care, motherhood, healthcare, family, community, technology, and AI.",
+        "canonical": "http://127.0.0.1:4173/en/leia/articles",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 88,
+        "load": 89,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/ask-leia",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Ask Leia | Blossom Baby",
+        "description": "A future-ready center for asking Leia questions through AI chat, voice chat, video responses, and private conversation history.",
+        "canonical": "http://127.0.0.1:4173/en/ask-leia",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 88,
+        "load": 88,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/about-leia",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "About Leia | Blossom Baby",
+        "description": "Discover who Leia is, why she exists, her mission, vision, values, story, and future as a global family media personality.",
+        "canonical": "http://127.0.0.1:4173/en/about-leia",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 94,
+        "load": 95,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/leia-story",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Leia Story and Timeline | Blossom Baby",
+        "description": "Follow Leia’s timeline from her beginning and learning phase through Blossom Baby, global expansion, and future media vision.",
+        "canonical": "http://127.0.0.1:4173/en/leia-story",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 87,
+        "load": 87,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/privacy",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Privacy Policy | Blossom Baby",
+        "description": "Read the Blossom Baby privacy foundation covering family data, analytics, cookies, advertising, user rights, retention, security, and international transfers.",
+        "canonical": "http://127.0.0.1:4173/en/privacy",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 87,
+        "load": 88,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/terms",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Terms of Service | Blossom Baby",
+        "description": "Review the Blossom Baby service terms covering acceptable use, content, intellectual property, subscriptions, healthcare information, liability, and termination.",
+        "canonical": "http://127.0.0.1:4173/en/terms",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 67,
+        "load": 67,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/cookies",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Cookie Policy | Blossom Baby",
+        "description": "Understand Blossom Baby cookie categories, purposes, consent controls, and choices for essential, analytics, performance, advertising, and personalization technologies.",
+        "canonical": "http://127.0.0.1:4173/en/cookies",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 98,
+        "load": 98,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/gdpr",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "GDPR Compliance | Blossom Baby",
+        "description": "Learn how Blossom Baby prepares for GDPR legal bases, data-subject rights, requests, consent withdrawal, international transfers, and supervisory complaints.",
+        "canonical": "http://127.0.0.1:4173/en/gdpr",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 648,
+        "load": 649,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/healthcare-disclaimer",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Healthcare Disclaimer | Blossom Baby",
+        "description": "Blossom Baby and Leia are not medical providers and do not diagnose, prescribe treatment, or replace qualified healthcare professionals or emergency services.",
+        "canonical": "http://127.0.0.1:4173/en/healthcare-disclaimer",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 67,
+        "load": 67,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/advertising-policy",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Advertising Policy | Blossom Baby",
+        "description": "Review Blossom Baby standards for sponsored and partner content, healthcare advertising, data limitations, advertiser requirements, review, and transparency.",
+        "canonical": "http://127.0.0.1:4173/en/advertising-policy",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 611,
+        "load": 612,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/blog",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Blossom Baby Blog | Family and Parenting Insights",
+        "description": "The future home of Blossom Baby articles, family insights, pregnancy guidance, baby development, and parent wellbeing resources.",
+        "canonical": "http://127.0.0.1:4173/en/blog",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 91,
+        "load": 92,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/press",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Blossom Baby Press and Media",
+        "description": "Press and media information for Blossom Baby, Leia, the family ecosystem, healthcare partnerships, and company updates.",
+        "canonical": "http://127.0.0.1:4173/en/press",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 600,
+        "load": 601,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/careers",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Careers at Blossom Baby",
+        "description": "Future career opportunities supporting the Blossom Baby family ecosystem, Leia, healthcare, community, and global growth.",
+        "canonical": "http://127.0.0.1:4173/en/careers",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 59,
+        "load": 59,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "path": "/en/does-not-exist",
+      "status": 200,
+      "language": "en",
+      "horizontalOverflow": 0,
+      "unnamedButtons": 0,
+      "unnamedFields": 0,
+      "brokenImages": [],
+      "metadata": {
+        "title": "Page Not Found | Blossom Baby",
+        "description": "The requested Blossom Baby page could not be found.",
+        "canonical": "http://127.0.0.1:4173/en/does-not-exist",
+        "hreflang": 27,
+        "schemas": 4
+      },
+      "timing": {
+        "domContentLoaded": 574,
+        "load": 575,
+        "transferSize": 1384
+      },
+      "localOptimizedImageUsed": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 360,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 375,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 414,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 430,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 820,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 1280,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 1366,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 1600,
+      "overflow": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 1920,
+      "overflow": 0,
+      "pageErrors": []
+    }
+  ],
+  "forms": [
+    {
+      "form": "contact-validation",
+      "invalidFields": 4
+    },
+    {
+      "form": "contact-submit",
+      "success": true
+    },
+    {
+      "form": "ask-leia-submit",
+      "success": true
+    },
+    {
+      "form": "early-access-submit",
+      "success": true
+    }
+  ],
+  "languagePersistence": {
+    "url": "http://127.0.0.1:4173/uk",
+    "lang": "uk"
+  },
+  "generatedAt": "2026-07-01T20:19:36.005Z"
+}

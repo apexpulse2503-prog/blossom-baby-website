@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "slots": ["hero", "leia", "vision", "healthcare", "advertisers", "investors", "community"],
+  "renditions": ["16x9", "9x16", "1x1"],
+  "expected": ["video.mp4", "video.webm", "captions.vtt", "poster.jpg", "thumbnail.jpg"],
+  "activation": "Register reviewed root-relative paths in src/media/videoRegistry.ts. Null sources remain poster-only and make no broken request."
+}

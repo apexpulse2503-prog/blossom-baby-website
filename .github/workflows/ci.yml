@@ -1,0 +1,47 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: blossom_test
+          POSTGRES_USER: blossom
+          POSTGRES_PASSWORD: blossom
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U blossom -d blossom_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://blossom:blossom@localhost:5432/blossom_test
+      REDIS_URL: redis://localhost:6379
+      JWT_ACCESS_SECRET: ci-only-secret-with-at-least-thirty-two-characters
+      EMAIL_FROM: no-reply@example.com
+      STORAGE_BUCKET: blossom-ci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run validate
+      - run: npm ci
+        working-directory: apps/api
+      - run: npx prisma validate
+        working-directory: apps/api
+      - run: npx prisma migrate deploy
+        working-directory: apps/api
+      - run: npm run validate
+        working-directory: apps/api
+      - run: docker build -t blossom-api:${{ github.sha }} apps/api
+      - run: docker build -t blossom-web:${{ github.sha }} .

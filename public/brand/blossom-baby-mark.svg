@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Blossom Baby">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f47fb0"/>
+      <stop offset="1" stop-color="#d95691"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="152" fill="#fff7f9"/>
+  <circle cx="256" cy="256" r="176" fill="url(#g)"/>
+  <text x="256" y="333" text-anchor="middle" font-family="Georgia, serif" font-size="230" font-weight="700" fill="#fff">B</text>
+</svg>
