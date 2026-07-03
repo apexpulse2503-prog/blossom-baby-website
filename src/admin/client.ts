@@ -5,6 +5,8 @@ export type AdminSession = { accessToken: string; refreshToken: string; roles: s
 
 const apiOrigin = (import.meta.env.VITE_ADMIN_API_URL || import.meta.env.VITE_API_ORIGIN || '').replace(/\/$/, '');
 
+export const isAdminBackendConfigured = Boolean(apiOrigin);
+
 function decodeRoles(token: string): string[] {
   try { return (JSON.parse(atob(token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))) as { roles?: string[] }).roles ?? []; } catch { return []; }
 }
@@ -21,6 +23,7 @@ export function readAdminSession(): AdminSession | null {
 export function clearAdminSession() { sessionStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(REFRESH_KEY); }
 
 export async function loginAdmin(email: string, password: string) {
+  if (!isAdminBackendConfigured) throw new Error('Admin backend is not configured');
   const response = await fetch(`${apiOrigin}/api/v1/auth/login`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Device-Id': crypto.randomUUID() }, body: JSON.stringify({ email, password, deviceName: 'Admin Web', rememberMe: false }) });
   if (!response.ok) throw new Error('Authentication failed');
   const envelope = await response.json() as { data?: { accessToken: string; refreshToken: string }; accessToken?: string; refreshToken?: string };
@@ -33,6 +36,7 @@ export async function loginAdmin(email: string, password: string) {
 }
 
 export async function adminRequest<T>(path: string, init?: RequestInit): Promise<T> {
+  if (!isAdminBackendConfigured) throw new Error('Admin backend is not configured');
   const session = readAdminSession();
   if (!session) throw new Error('Session required');
   const response = await fetch(`${apiOrigin}${path}`, { ...init, headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${session.accessToken}`, ...init?.headers } });

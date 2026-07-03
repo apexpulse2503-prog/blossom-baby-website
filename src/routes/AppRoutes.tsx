@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import { tr } from '../localization/runtime';
 import { legalDocuments } from '../legal/legalDocuments';
 import { paths } from './paths';
@@ -51,6 +51,9 @@ export default function AppRoutes() {
     <Suspense fallback={<RouteLoading />}>
       <Routes>
         <Route path="/admin/*" element={<AdminPlatformPage />} />
+        <Route path="/dashboard" element={<Navigate replace to="/admin/dashboard" />} />
+        <Route path="/cms/*" element={<Navigate replace to="/admin/pages" />} />
+        <Route path="/studio/*" element={<Navigate replace to="/admin/pages" />} />
         <Route path="/:locale" element={<PublicLayout />}>
         <Route index element={<HomePage />} />
         <Route path={relative(paths.healthcare)} element={<HealthcarePage />} />

@@ -3,6 +3,22 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/admin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/(dashboard|cms|studio)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/(cms|studio)/(.*)",
+      "destination": "/index.html"
+    },
+    {
       "source": "/((?!assets/|images/|icons/|media/|og/|brand/|press/|investors/|videos/|social/|robots.txt|sitemap.xml|manifest.webmanifest|manifest.json|browserconfig.xml|favicon|apple-touch-icon|sw.js|offline.html).*)",
       "destination": "/index.html"
     }
