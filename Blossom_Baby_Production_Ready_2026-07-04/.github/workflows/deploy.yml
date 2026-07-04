@@ -1,0 +1,17 @@
+name: Deploy
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        type: choice
+        options: [staging, production]
+        required: true
+jobs:
+  promote:
+    environment: ${{ inputs.environment }}
+    runs-on: ubuntu-latest
+    permissions: { contents: read, id-token: write }
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Connect the approved cloud deployment adapter and promote immutable image $GITHUB_SHA"
+      - run: echo "Required order: migrations, workers, API, web, smoke checks"

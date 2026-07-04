@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /*/admin
+Disallow: /internal
+Disallow: /*/internal
+Disallow: /dashboard
+Disallow: /*/dashboard
+Disallow: /account
+Disallow: /*/account
+Disallow: /api
+
+Sitemap: https://blossombaby.com/sitemap.xml

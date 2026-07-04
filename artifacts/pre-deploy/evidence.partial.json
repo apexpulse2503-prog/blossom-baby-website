@@ -1,0 +1,2599 @@
+[
+  {
+    "route": "root",
+    "requestedPath": "/",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/root-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/en",
+    "finalPath": "/en",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "description": "Discover the future Blossom Baby family ecosystem for pregnancy, child development, maternal wellbeing, trusted knowledge, community, healthcare pathways and Leia AI.",
+    "h1": "Your family, held in one gentle ecosystem",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 116,
+      "labels": [
+        "Contact",
+        "Join Early Access",
+        "Request Early Access",
+        "Meet Leia",
+        "Explore Ecosystem→",
+        "Start Your Family Journey",
+        "Request Media Kit",
+        "Meet Leia",
+        "Explore Ecosystem",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Request Early Access",
+        "See How It Comes Together",
+        "Request Early Access",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Meet Leia",
+        "Request Early Access",
+        "Join Advertiser Waitlist",
+        "Explore the Full Platform",
+        "Meet Leia",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Meet Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Get early access to new features",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Explore Leia Articles",
+        "Ask Leia",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Request Media Kit",
+        "Request Early Access",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Explore the Investor Vision",
+        "Request Early Access",
+        "Contact Healthcare Team",
+        "Request Early Access",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit",
+        "Join Advertiser Waitlist",
+        "Join Advertiser Waitlist",
+        "Request Media Kit",
+        "Request Early Access",
+        "08Contact Investor RelationsLearn About the Vision",
+        "Contact Investor Relations",
+        "Contact Investor Relations",
+        "Request Investor Materials",
+        "Request Early Access",
+        "Family Early Access",
+        "Request Family Early Access",
+        "Join Advertiser Waitlist",
+        "Contact Healthcare Team",
+        "Contact Investor Relations",
+        "FamilyJoin before launch to help shape a safer, more useful international family ecosystem.Join the First Generation →",
+        "Healthcare professionalJoin before launch to help shape a safer, more useful international family ecosystem.Partner Program →",
+        "HealthcareJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Pathway →",
+        "AdvertiserJoin before launch to help shape a safer, more useful international family ecosystem.Become a Founding Partner →",
+        "For partnersJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Inquiry →",
+        "Request Media Kit",
+        "Contact Our Team",
+        "Request Early Access",
+        "FamilyStart Your Family JourneyRequest a place in the first family cohort and help shape a calmer ecosystem from pregnancy through the first years of childhood.",
+        "AdvertiserBecome a Founding PartnerApply for pre-launch review and explore a responsible place in the Blossom Baby ecosystem before public campaigns begin.",
+        "HealthcareContact Healthcare TeamA planned process for credential review, service information and ongoing participation standards.",
+        "InvestorContact Investor RelationsEarly-access learning, product validation, responsible partnerships and carefully scoped beta experiences.",
+        "Meet Leia",
+        "Request Media Kit",
+        "Learn About the Vision",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 53800,
+      "bottomY": 52800,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "en",
+    "requestedPath": "/en",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/en-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/en",
+    "finalPath": "/en",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "description": "Discover the future Blossom Baby family ecosystem for pregnancy, child development, maternal wellbeing, trusted knowledge, community, healthcare pathways and Leia AI.",
+    "h1": "Your family, held in one gentle ecosystem",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 116,
+      "labels": [
+        "Contact",
+        "Join Early Access",
+        "Request Early Access",
+        "Meet Leia",
+        "Explore Ecosystem→",
+        "Start Your Family Journey",
+        "Request Media Kit",
+        "Meet Leia",
+        "Explore Ecosystem",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Request Early Access",
+        "See How It Comes Together",
+        "Request Early Access",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Meet Leia",
+        "Request Early Access",
+        "Join Advertiser Waitlist",
+        "Explore the Full Platform",
+        "Meet Leia",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Meet Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Get early access to new features",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Explore Leia Articles",
+        "Ask Leia",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Request Media Kit",
+        "Request Early Access",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Explore the Investor Vision",
+        "Request Early Access",
+        "Contact Healthcare Team",
+        "Request Early Access",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit",
+        "Join Advertiser Waitlist",
+        "Join Advertiser Waitlist",
+        "Request Media Kit",
+        "Request Early Access",
+        "08Contact Investor RelationsLearn About the Vision",
+        "Contact Investor Relations",
+        "Contact Investor Relations",
+        "Request Investor Materials",
+        "Request Early Access",
+        "Family Early Access",
+        "Request Family Early Access",
+        "Join Advertiser Waitlist",
+        "Contact Healthcare Team",
+        "Contact Investor Relations",
+        "FamilyJoin before launch to help shape a safer, more useful international family ecosystem.Join the First Generation →",
+        "Healthcare professionalJoin before launch to help shape a safer, more useful international family ecosystem.Partner Program →",
+        "HealthcareJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Pathway →",
+        "AdvertiserJoin before launch to help shape a safer, more useful international family ecosystem.Become a Founding Partner →",
+        "For partnersJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Inquiry →",
+        "Request Media Kit",
+        "Contact Our Team",
+        "Request Early Access",
+        "FamilyStart Your Family JourneyRequest a place in the first family cohort and help shape a calmer ecosystem from pregnancy through the first years of childhood.",
+        "AdvertiserBecome a Founding PartnerApply for pre-launch review and explore a responsible place in the Blossom Baby ecosystem before public campaigns begin.",
+        "HealthcareContact Healthcare TeamA planned process for credential review, service information and ongoing participation standards.",
+        "InvestorContact Investor RelationsEarly-access learning, product validation, responsible partnerships and carefully scoped beta experiences.",
+        "Meet Leia",
+        "Request Media Kit",
+        "Learn About the Vision",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 53800,
+      "bottomY": 52800,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "ru",
+    "requestedPath": "/ru",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/ru-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/ru",
+    "finalPath": "/ru",
+    "title": "Blossom Baby — путешествие вашей семьи под руководством интеллекта",
+    "description": "Откройте будущую семейную экосистему Blossom Baby для беременности, развития ребёнка, благополучия мамы, проверенных знаний, сообщества, healthcare-маршрутов и Leia AI.",
+    "h1": "Более спокойное будущее для каждой семьи",
+    "htmlLang": "ru",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [
+      "One continuous family experience — fewer disconnected tools, less repeated context and more room for the moments that matter.",
+      "Start Your Family Journey",
+      "Growing family",
+      "Фундаменты локализации, контента и партнёрств созданы для ответственного масштабирования между языками, регионами и healthcare-контекстами.",
+      "Изучайте ответственные пути для healthcare, образования, медиа и семейных брендов.",
+      "Family-safe нативные карточки",
+      "Family photography",
+      "Healthcare illustrations",
+      "Community illustrations",
+      "Инвестиционное направление объединяет беременность, уход за ребёнком, семейное благополучие, healthcare-навигацию, сообщество и медиа — с валидацией до масштабирования.",
+      "Чётко отмеченный партнёрский контент, отделённый от независимых редакционных и healthcare-материалов.",
+      "Providers can prepare for a future digital presence built around transparent credentials, educational value and better-prepared family conversations.",
+      "Healthcare-сценарии должны пояснять, когда уместна квалифицированная или неотложная помощь.",
+      "Связаться с healthcare-командой",
+      "Community is designed for belonging without pressure: moderated spaces, consented stories and local connection with visible safety boundaries.",
+      "Early partners can help define a more respectful standard for family advertising before inventory, measurement and public campaigns are activated.",
+      "Join the first wave of family-first brands",
+      "Взаимодействуйте с семьями в уместном контексте беременности, раннего детства, благополучия мамы, healthcare и повседневной семейной жизни.",
+      "A limited, application-led pathway for relevant brands that value family safety, transparent labeling and useful participation.",
+      "Your path into the ecosystem",
+      "Partnership team contact",
+      "Family-first launch brands with broad relevance.",
+      "Early strategic collaboration around launch principles and category fit.",
+      "Healthcare Sponsor",
+      "Within the healthcare partner environment, separate from independent guidance."
+    ],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/ru#hero",
+        "/ru",
+        "/ru/leia",
+        "/ru/healthcare",
+        "/ru/community",
+        "/ru/knowledge",
+        "/ru/advertisers",
+        "/ru/investors",
+        "/ru/contact",
+        "/ru#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 83,
+      "labels": [
+        "Присоединяйтесь к раннему доступу",
+        "Запросить ранний доступ",
+        "Познакомиться с Leia",
+        "Изучить экосистему→",
+        "Start Your Family Journey",
+        "Познакомиться с Leia",
+        "Изучить экосистему",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Запросить ранний доступ",
+        "Запросить ранний доступ",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Познакомиться с Leia",
+        "Запросить ранний доступ",
+        "Познакомиться с Leia",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Познакомиться с Leia",
+        "Получите ранний доступ к новым функциям",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Запросить ранний доступ",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Изучить видение для инвесторов",
+        "Запросить ранний доступ",
+        "Связаться с healthcare-командой",
+        "Запросить ранний доступ",
+        "Join Advertiser Waitlist",
+        "Запросить ранний доступ",
+        "08Связаться с Investor RelationsLearn About the Vision",
+        "Связаться с Investor Relations",
+        "Связаться с Investor Relations",
+        "Запросить ранний доступ",
+        "Family Early Access",
+        "Request Family Early Access",
+        "Join Advertiser Waitlist",
+        "Связаться с healthcare-командой",
+        "Связаться с Investor Relations",
+        "СемьяJoin before launch to help shape a safer, more useful international family ecosystem.Присоединяйтесь к первому поколению →",
+        "Медицинский работникJoin before launch to help shape a safer, more useful international family ecosystem.Партнёрская программа →",
+        "МедицинаJoin before launch to help shape a safer, more useful international family ecosystem.Путь партнёрства →",
+        "РекламодательJoin before launch to help shape a safer, more useful international family ecosystem.Become a Founding Partner →",
+        "Для партнёровJoin before launch to help shape a safer, more useful international family ecosystem.Запрос о партнёрстве →",
+        "В каких странах доступен Blossom Baby?",
+        "Запросить ранний доступ",
+        "СемьяStart Your Family JourneyRequest a place in the first family cohort and help shape a calmer ecosystem from pregnancy through the first years of childhood.",
+        "РекламодательBecome a Founding PartnerApply for pre-launch review and explore a responsible place in the Blossom Baby ecosystem before public campaigns begin.",
+        "МедицинаСвязаться с healthcare-командойПланируемый процесс проверки квалификаций, услуг и стандартов участия.",
+        "ИнвесторСвязаться с Investor RelationsОбучение на раннем доступе, валидация продукта, ответственные партнёрства и чётко ограниченные beta-сценарии.",
+        "Познакомиться с Leia",
+        "Learn About the Vision",
+        "Связаться с Блоссом Бэби",
+        "Family Early AccessRequest Family Early Access",
+        "МедицинаСвязаться с healthcare-командой",
+        "Связаться с Блоссом Бэби"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 55457,
+      "bottomY": 54457,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/ru#hero",
+        "status": 200
+      },
+      {
+        "href": "/ru",
+        "status": 200
+      },
+      {
+        "href": "/ru/leia",
+        "status": 200
+      },
+      {
+        "href": "/ru/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/ru/community",
+        "status": 200
+      },
+      {
+        "href": "/ru/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/ru/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/ru/investors",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      },
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "advertisers",
+    "requestedPath": "/advertisers",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/advertisers-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/en/advertisers",
+    "finalPath": "/en/advertisers",
+    "title": "Family Audience Advertising and Brand Partnerships | Blossom Baby",
+    "description": "Responsible partnership opportunities for family brands, clinics, education services, vitamins, child-development centers and useful family products.",
+    "h1": "Reach the Family Audience",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 15,
+      "labels": [
+        "Contact",
+        "Join Early Access",
+        "Contact Advertising Team",
+        "See How It Comes Together",
+        "Join Advertiser Waitlist",
+        "Contact Advertising Team",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 10451,
+      "bottomY": 9451,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "investors",
+    "requestedPath": "/investors",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/investors-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/en/investors",
+    "finalPath": "/en/investors",
+    "title": "Investor Relations and Family Technology Vision | Blossom Baby",
+    "description": "Explore the Blossom Baby vision for scalable family infrastructure combining AI, knowledge, healthcare pathways, community, media and responsible advertising.",
+    "h1": "The Future of Family Intelligence",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 14,
+      "labels": [
+        "Contact",
+        "Join Early Access",
+        "Contact Investor Relations",
+        "See How It Comes Together",
+        "Contact Investor Relations",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 10738,
+      "bottomY": 9738,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "community",
+    "requestedPath": "/community",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/community-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/en/community",
+    "finalPath": "/en/community",
+    "title": "Family Community and Parent Support | Blossom Baby",
+    "description": "A future family community for parent stories, honest questions, peer support, moderated learning, local groups and shared experience.",
+    "h1": "Families Grow Stronger Together",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 14,
+      "labels": [
+        "Contact",
+        "Join Early Access",
+        "Join Early Access",
+        "Meet Leia",
+        "Join Early Access",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 4766,
+      "bottomY": 3766,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "healthcare",
+    "requestedPath": "/healthcare",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/healthcare-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/en/healthcare",
+    "finalPath": "/en/healthcare",
+    "title": "Healthcare Network for Families and Providers | Blossom Baby",
+    "description": "Explore trusted health education, family observation tools and future partnerships with qualified clinics, doctors and development centers — without diagnosis or treatment promises.",
+    "h1": "Trusted Support for Every Family",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 15,
+      "labels": [
+        "Contact",
+        "Join Early Access",
+        "Contact Healthcare Team",
+        "Explore the Full Platform",
+        "Contact Healthcare Team",
+        "Contact Healthcare Team",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 6269,
+      "bottomY": 5269,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "about-leia",
+    "requestedPath": "/about-leia",
+    "viewport": "desktop",
+    "dimensions": {
+      "width": 1440,
+      "height": 1000
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/about-leia-desktop.png",
+    "finalUrl": "http://127.0.0.1:4173/en/about-leia",
+    "finalPath": "/en/about-leia",
+    "title": "About Leia | Blossom Baby",
+    "description": "Discover who Leia is, why she exists, her mission, vision, values, story, and future as a global family media personality.",
+    "h1": "The Personality Behind the Blossom Baby Voice",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 12,
+      "labels": [
+        "Contact",
+        "Join Early Access",
+        "Ask Leia",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": null,
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 5463,
+      "bottomY": 4463,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "root",
+    "requestedPath": "/",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/root-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/en",
+    "finalPath": "/en",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "description": "Discover the future Blossom Baby family ecosystem for pregnancy, child development, maternal wellbeing, trusted knowledge, community, healthcare pathways and Leia AI.",
+    "h1": "Your family, held in one gentle ecosystem",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 115,
+      "labels": [
+        "Request Early Access",
+        "Meet Leia",
+        "Explore Ecosystem→",
+        "Start Your Family Journey",
+        "Request Media Kit",
+        "Meet Leia",
+        "Explore Ecosystem",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Request Early Access",
+        "See How It Comes Together",
+        "Request Early Access",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Meet Leia",
+        "Request Early Access",
+        "Join Advertiser Waitlist",
+        "Explore the Full Platform",
+        "Meet Leia",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Meet Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Get early access to new features",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Explore Leia Articles",
+        "Ask Leia",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Request Media Kit",
+        "Request Early Access",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Explore the Investor Vision",
+        "Request Early Access",
+        "Contact Healthcare Team",
+        "Request Early Access",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit",
+        "Join Advertiser Waitlist",
+        "Join Advertiser Waitlist",
+        "Request Media Kit",
+        "Request Early Access",
+        "Request Media Kit",
+        "08Contact Investor RelationsLearn About the Vision",
+        "Contact Investor Relations",
+        "Contact Investor Relations",
+        "Request Investor Materials",
+        "Request Early Access",
+        "Family Early Access",
+        "Request Family Early Access",
+        "Join Advertiser Waitlist",
+        "Contact Healthcare Team",
+        "Contact Investor Relations",
+        "FamilyJoin before launch to help shape a safer, more useful international family ecosystem.Join the First Generation →",
+        "Healthcare professionalJoin before launch to help shape a safer, more useful international family ecosystem.Partner Program →",
+        "HealthcareJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Pathway →",
+        "AdvertiserJoin before launch to help shape a safer, more useful international family ecosystem.Become a Founding Partner →",
+        "For partnersJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Inquiry →",
+        "Request Media Kit",
+        "Contact Our Team",
+        "Request Early Access",
+        "FamilyStart Your Family JourneyRequest a place in the first family cohort and help shape a calmer ecosystem from pregnancy through the first years of childhood.",
+        "AdvertiserBecome a Founding PartnerApply for pre-launch review and explore a responsible place in the Blossom Baby ecosystem before public campaigns begin.",
+        "HealthcareContact Healthcare TeamA planned process for credential review, service information and ongoing participation standards.",
+        "InvestorContact Investor RelationsEarly-access learning, product validation, responsible partnerships and carefully scoped beta experiences.",
+        "Meet Leia",
+        "Request Media Kit",
+        "Learn About the Vision",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Home",
+        "Leia",
+        "Healthcare",
+        "Community",
+        "Knowledge",
+        "Advertisers",
+        "Investors",
+        "Contact",
+        "Follow Leia",
+        "Open Leia Hub",
+        "Join Early Access"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 23311,
+      "bottomY": 22467,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "en",
+    "requestedPath": "/en",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/en-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/en",
+    "finalPath": "/en",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "description": "Discover the future Blossom Baby family ecosystem for pregnancy, child development, maternal wellbeing, trusted knowledge, community, healthcare pathways and Leia AI.",
+    "h1": "Your family, held in one gentle ecosystem",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 115,
+      "labels": [
+        "Request Early Access",
+        "Meet Leia",
+        "Explore Ecosystem→",
+        "Start Your Family Journey",
+        "Request Media Kit",
+        "Meet Leia",
+        "Explore Ecosystem",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Request Early Access",
+        "See How It Comes Together",
+        "Request Early Access",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Meet Leia",
+        "Request Early Access",
+        "Join Advertiser Waitlist",
+        "Explore the Full Platform",
+        "Meet Leia",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Join Early Access",
+        "Meet Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Ask Leia",
+        "Get early access to new features",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Explore Leia Articles",
+        "Ask Leia",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Press Contact →",
+        "Request Media Kit",
+        "Request Early Access",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Explore the Investor Vision",
+        "Request Early Access",
+        "Contact Healthcare Team",
+        "Request Early Access",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit →",
+        "Request Media Kit",
+        "Join Advertiser Waitlist",
+        "Join Advertiser Waitlist",
+        "Request Media Kit",
+        "Request Early Access",
+        "Request Media Kit",
+        "08Contact Investor RelationsLearn About the Vision",
+        "Contact Investor Relations",
+        "Contact Investor Relations",
+        "Request Investor Materials",
+        "Request Early Access",
+        "Family Early Access",
+        "Request Family Early Access",
+        "Join Advertiser Waitlist",
+        "Contact Healthcare Team",
+        "Contact Investor Relations",
+        "FamilyJoin before launch to help shape a safer, more useful international family ecosystem.Join the First Generation →",
+        "Healthcare professionalJoin before launch to help shape a safer, more useful international family ecosystem.Partner Program →",
+        "HealthcareJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Pathway →",
+        "AdvertiserJoin before launch to help shape a safer, more useful international family ecosystem.Become a Founding Partner →",
+        "For partnersJoin before launch to help shape a safer, more useful international family ecosystem.Partnership Inquiry →",
+        "Request Media Kit",
+        "Contact Our Team",
+        "Request Early Access",
+        "FamilyStart Your Family JourneyRequest a place in the first family cohort and help shape a calmer ecosystem from pregnancy through the first years of childhood.",
+        "AdvertiserBecome a Founding PartnerApply for pre-launch review and explore a responsible place in the Blossom Baby ecosystem before public campaigns begin.",
+        "HealthcareContact Healthcare TeamA planned process for credential review, service information and ongoing participation standards.",
+        "InvestorContact Investor RelationsEarly-access learning, product validation, responsible partnerships and carefully scoped beta experiences.",
+        "Meet Leia",
+        "Request Media Kit",
+        "Learn About the Vision",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Home",
+        "Leia",
+        "Healthcare",
+        "Community",
+        "Knowledge",
+        "Advertisers",
+        "Investors",
+        "Contact",
+        "Follow Leia",
+        "Open Leia Hub",
+        "Join Early Access"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 23311,
+      "bottomY": 22467,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "ru",
+    "requestedPath": "/ru",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/ru-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/ru",
+    "finalPath": "/ru",
+    "title": "Blossom Baby — путешествие вашей семьи под руководством интеллекта",
+    "description": "Откройте будущую семейную экосистему Blossom Baby для беременности, развития ребёнка, благополучия мамы, проверенных знаний, сообщества, healthcare-маршрутов и Leia AI.",
+    "h1": "Более спокойное будущее для каждой семьи",
+    "htmlLang": "ru",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [
+      "One continuous family experience — fewer disconnected tools, less repeated context and more room for the moments that matter.",
+      "Start Your Family Journey",
+      "Family Early Access",
+      "Request Family Early Access",
+      "Связаться с healthcare-командой"
+    ],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/ru#hero",
+        "/ru",
+        "/ru/leia",
+        "/ru/healthcare",
+        "/ru/community",
+        "/ru/knowledge",
+        "/ru/advertisers",
+        "/ru/investors",
+        "/ru/contact",
+        "/ru#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 82,
+      "labels": [
+        "Запросить ранний доступ",
+        "Познакомиться с Leia",
+        "Изучить экосистему→",
+        "Start Your Family Journey",
+        "Познакомиться с Leia",
+        "Изучить экосистему",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Запросить ранний доступ",
+        "Запросить ранний доступ",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Познакомиться с Leia",
+        "Запросить ранний доступ",
+        "Познакомиться с Leia",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Присоединяйтесь к раннему доступу",
+        "Познакомиться с Leia",
+        "Получите ранний доступ к новым функциям",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Start Your Family Journey",
+        "Запросить ранний доступ",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Learn About the Vision",
+        "Изучить видение для инвесторов",
+        "Запросить ранний доступ",
+        "Связаться с healthcare-командой",
+        "Запросить ранний доступ",
+        "Join Advertiser Waitlist",
+        "Запросить ранний доступ",
+        "08Связаться с Investor RelationsLearn About the Vision",
+        "Связаться с Investor Relations",
+        "Связаться с Investor Relations",
+        "Запросить ранний доступ",
+        "Family Early Access",
+        "Request Family Early Access",
+        "Join Advertiser Waitlist",
+        "Связаться с healthcare-командой",
+        "Связаться с Investor Relations",
+        "СемьяJoin before launch to help shape a safer, more useful international family ecosystem.Присоединяйтесь к первому поколению →",
+        "Медицинский работникJoin before launch to help shape a safer, more useful international family ecosystem.Партнёрская программа →",
+        "МедицинаJoin before launch to help shape a safer, more useful international family ecosystem.Путь партнёрства →",
+        "РекламодательJoin before launch to help shape a safer, more useful international family ecosystem.Become a Founding Partner →",
+        "Для партнёровJoin before launch to help shape a safer, more useful international family ecosystem.Запрос о партнёрстве →",
+        "В каких странах доступен Blossom Baby?",
+        "Запросить ранний доступ",
+        "СемьяStart Your Family JourneyRequest a place in the first family cohort and help shape a calmer ecosystem from pregnancy through the first years of childhood.",
+        "РекламодательBecome a Founding PartnerApply for pre-launch review and explore a responsible place in the Blossom Baby ecosystem before public campaigns begin.",
+        "МедицинаСвязаться с healthcare-командойПланируемый процесс проверки квалификаций, услуг и стандартов участия.",
+        "ИнвесторСвязаться с Investor RelationsОбучение на раннем доступе, валидация продукта, ответственные партнёрства и чётко ограниченные beta-сценарии.",
+        "Познакомиться с Leia",
+        "Learn About the Vision",
+        "Связаться с Блоссом Бэби",
+        "Family Early AccessRequest Family Early Access",
+        "МедицинаСвязаться с healthcare-командой",
+        "Связаться с Блоссом Бэби"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Главная",
+        "Leia",
+        "Здравоохранение",
+        "Сообщество",
+        "Знания",
+        "Рекламодатели",
+        "Инвесторы",
+        "Контакты",
+        "Следуй за Leia",
+        "Открыть Центр Leia",
+        "Присоединяйтесь к раннему доступу"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 24050,
+      "bottomY": 23206,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/ru#hero",
+        "status": 200
+      },
+      {
+        "href": "/ru",
+        "status": 200
+      },
+      {
+        "href": "/ru/leia",
+        "status": 200
+      },
+      {
+        "href": "/ru/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/ru/community",
+        "status": 200
+      },
+      {
+        "href": "/ru/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/ru/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/ru/investors",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      },
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "advertisers",
+    "requestedPath": "/advertisers",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/advertisers-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/en/advertisers",
+    "finalPath": "/en/advertisers",
+    "title": "Family Audience Advertising and Brand Partnerships | Blossom Baby",
+    "description": "Responsible partnership opportunities for family brands, clinics, education services, vitamins, child-development centers and useful family products.",
+    "h1": "Reach the Family Audience",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 13,
+      "labels": [
+        "Contact Advertising Team",
+        "See How It Comes Together",
+        "Join Advertiser Waitlist",
+        "Contact Advertising Team",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Home",
+        "Leia",
+        "Healthcare",
+        "Community",
+        "Knowledge",
+        "Advertisers",
+        "Investors",
+        "Contact",
+        "Follow Leia",
+        "Open Leia Hub",
+        "Join Early Access"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 18377,
+      "bottomY": 17533,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "investors",
+    "requestedPath": "/investors",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/investors-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/en/investors",
+    "finalPath": "/en/investors",
+    "title": "Investor Relations and Family Technology Vision | Blossom Baby",
+    "description": "Explore the Blossom Baby vision for scalable family infrastructure combining AI, knowledge, healthcare pathways, community, media and responsible advertising.",
+    "h1": "The Future of Family Intelligence",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 12,
+      "labels": [
+        "Contact Investor Relations",
+        "See How It Comes Together",
+        "Contact Investor Relations",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Home",
+        "Leia",
+        "Healthcare",
+        "Community",
+        "Knowledge",
+        "Advertisers",
+        "Investors",
+        "Contact",
+        "Follow Leia",
+        "Open Leia Hub",
+        "Join Early Access"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 18905,
+      "bottomY": 18061,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "community",
+    "requestedPath": "/community",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/community-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/en/community",
+    "finalPath": "/en/community",
+    "title": "Family Community and Parent Support | Blossom Baby",
+    "description": "A future family community for parent stories, honest questions, peer support, moderated learning, local groups and shared experience.",
+    "h1": "Families Grow Stronger Together",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 12,
+      "labels": [
+        "Join Early Access",
+        "Meet Leia",
+        "Join Early Access",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Home",
+        "Leia",
+        "Healthcare",
+        "Community",
+        "Knowledge",
+        "Advertisers",
+        "Investors",
+        "Contact",
+        "Follow Leia",
+        "Open Leia Hub",
+        "Join Early Access"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 7303,
+      "bottomY": 6459,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "healthcare",
+    "requestedPath": "/healthcare",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/healthcare-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/en/healthcare",
+    "finalPath": "/en/healthcare",
+    "title": "Healthcare Network for Families and Providers | Blossom Baby",
+    "description": "Explore trusted health education, family observation tools and future partnerships with qualified clinics, doctors and development centers — without diagnosis or treatment promises.",
+    "h1": "Trusted Support for Every Family",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 13,
+      "labels": [
+        "Contact Healthcare Team",
+        "Explore the Full Platform",
+        "Contact Healthcare Team",
+        "Contact Healthcare Team",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Home",
+        "Leia",
+        "Healthcare",
+        "Community",
+        "Knowledge",
+        "Advertisers",
+        "Investors",
+        "Contact",
+        "Follow Leia",
+        "Open Leia Hub",
+        "Join Early Access"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 10762,
+      "bottomY": 9918,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "route": "about-leia",
+    "requestedPath": "/about-leia",
+    "viewport": "mobile",
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "httpStatus": 200,
+    "screenshot": "artifacts/pre-deploy/about-leia-mobile.png",
+    "finalUrl": "http://127.0.0.1:4173/en/about-leia",
+    "finalPath": "/en/about-leia",
+    "title": "About Leia | Blossom Baby",
+    "description": "Discover who Leia is, why she exists, her mission, vision, values, story, and future as a global family media personality.",
+    "h1": "The Personality Behind the Blossom Baby Voice",
+    "htmlLang": "en",
+    "rawTranslationKeys": [],
+    "englishFallbackSignals": [],
+    "navigation": {
+      "totalHeaderLinks": 13,
+      "emptyLabels": 0,
+      "invalidHrefs": [],
+      "localHrefs": [
+        "/en#hero",
+        "/en",
+        "/en/leia",
+        "/en/healthcare",
+        "/en/community",
+        "/en/knowledge",
+        "/en/advertisers",
+        "/en/investors",
+        "/en/contact",
+        "/en#early-access"
+      ]
+    },
+    "ctas": {
+      "visibleCount": 10,
+      "labels": [
+        "Ask Leia",
+        "Contact Blossom Baby",
+        "Family Early AccessRequest Family Early Access",
+        "AdvertiserRequest Media Kit",
+        "HealthcareContact Healthcare Team",
+        "InvestorRequest Investor Materials",
+        "Request Media Kit",
+        "Contact Blossom Baby",
+        "Ask Leia",
+        "Contact"
+      ],
+      "invalidHrefs": [],
+      "disabledButtons": []
+    },
+    "accessibility": {
+      "unnamedVisibleButtons": 0,
+      "unnamedVisibleLinks": 0
+    },
+    "layout": {
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflow": false
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "visibleNamedLinks": [
+        "BBlossom Baby",
+        "Home",
+        "Leia",
+        "Healthcare",
+        "Community",
+        "Knowledge",
+        "Advertisers",
+        "Investors",
+        "Contact",
+        "Follow Leia",
+        "Open Leia Hub",
+        "Join Early Access"
+      ]
+    },
+    "scroll": {
+      "startY": 0,
+      "scrollHeight": 7445,
+      "bottomY": 6601,
+      "returnedToTop": true,
+      "reachedBottom": true
+    },
+    "linkChecks": [
+      {
+        "href": "/en#hero",
+        "status": 200
+      },
+      {
+        "href": "/en",
+        "status": 200
+      },
+      {
+        "href": "/en/leia",
+        "status": 200
+      },
+      {
+        "href": "/en/healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/community",
+        "status": 200
+      },
+      {
+        "href": "/en/knowledge",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  }
+]

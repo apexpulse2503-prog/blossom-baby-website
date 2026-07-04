@@ -1,0 +1,202 @@
+[
+  {
+    "name": "root",
+    "requestedPath": "/",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/root.png",
+    "finalUrl": "http://127.0.0.1:4173/en",
+    "finalPath": "/en",
+    "hash": "",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "h1": "Your family, held in one gentle ecosystem",
+    "homePageCount": 1,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "en",
+    "requestedPath": "/en",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/en.png",
+    "finalUrl": "http://127.0.0.1:4173/en",
+    "finalPath": "/en",
+    "hash": "",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "h1": "Your family, held in one gentle ecosystem",
+    "homePageCount": 1,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "ru",
+    "requestedPath": "/ru",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/ru.png",
+    "finalUrl": "http://127.0.0.1:4173/ru",
+    "finalPath": "/ru",
+    "hash": "",
+    "title": "Blossom Baby — путешествие вашей семьи под руководством интеллекта",
+    "h1": "Более спокойное будущее для каждой семьи",
+    "homePageCount": 1,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "hash-en",
+    "requestedPath": "/#/en",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/hash-en.png",
+    "finalUrl": "http://127.0.0.1:4173/en#/en",
+    "finalPath": "/en",
+    "hash": "#/en",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "h1": "Your family, held in one gentle ecosystem",
+    "homePageCount": 1,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "hash-ru",
+    "requestedPath": "/#/ru",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/hash-ru.png",
+    "finalUrl": "http://127.0.0.1:4173/en#/ru",
+    "finalPath": "/en",
+    "hash": "#/ru",
+    "title": "Blossom Baby — Your Family's Journey, Guided by Intelligence",
+    "h1": "Your family, held in one gentle ecosystem",
+    "homePageCount": 1,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "advertisers",
+    "requestedPath": "/advertisers",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/advertisers.png",
+    "finalUrl": "http://127.0.0.1:4173/en/advertisers",
+    "finalPath": "/en/advertisers",
+    "hash": "",
+    "title": "Family Audience Advertising and Brand Partnerships | Blossom Baby",
+    "h1": "Reach the Family Audience",
+    "homePageCount": 0,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/AdvertisersPage-5-a0yIQL.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "investors",
+    "requestedPath": "/investors",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/investors.png",
+    "finalUrl": "http://127.0.0.1:4173/en/investors",
+    "finalPath": "/en/investors",
+    "hash": "",
+    "title": "Investor Relations and Family Technology Vision | Blossom Baby",
+    "h1": "The Future of Family Intelligence",
+    "homePageCount": 0,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/InvestorsPage-U8A7LaQ4.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "community",
+    "requestedPath": "/community",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/community.png",
+    "finalUrl": "http://127.0.0.1:4173/en/community",
+    "finalPath": "/en/community",
+    "hash": "",
+    "title": "Family Community and Parent Support | Blossom Baby",
+    "h1": "Families Grow Stronger Together",
+    "homePageCount": 0,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/CommunityPage-CWLirPhm.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "healthcare",
+    "requestedPath": "/healthcare",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/healthcare.png",
+    "finalUrl": "http://127.0.0.1:4173/en/healthcare",
+    "finalPath": "/en/healthcare",
+    "hash": "",
+    "title": "Healthcare Network for Families and Providers | Blossom Baby",
+    "h1": "Trusted Support for Every Family",
+    "homePageCount": 0,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HealthcarePage-zzwngrYh.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "about-leia",
+    "requestedPath": "/about-leia",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "screenshot": "artifacts/final-release/about-leia.png",
+    "finalUrl": "http://127.0.0.1:4173/en/about-leia",
+    "finalPath": "/en/about-leia",
+    "hash": "",
+    "title": "About Leia | Blossom Baby",
+    "h1": "The Personality Behind the Blossom Baby Voice",
+    "homePageCount": 0,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/AboutLeiaPage-BQOthqdC.js"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  }
+]

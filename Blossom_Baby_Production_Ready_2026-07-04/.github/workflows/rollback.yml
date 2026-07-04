@@ -1,0 +1,13 @@
+name: Rollback
+on:
+  workflow_dispatch:
+    inputs:
+      environment: { required: true, type: choice, options: [staging, production] }
+      release_id: { required: true, type: string }
+jobs:
+  rollback:
+    environment: ${{ inputs.environment }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Reconnect traffic to approved release ${{ inputs.release_id }}"
+      - run: echo "Do not reverse non-backward-compatible database migrations automatically"

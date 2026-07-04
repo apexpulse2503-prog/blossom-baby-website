@@ -1,0 +1,140 @@
+[
+  {
+    "name": "root",
+    "requestedPath": "/",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "finalPath": "/en",
+    "h1": "Your family, held in one gentle ecosystem",
+    "homePageCount": 1,
+    "advertisersHeadingPresent": false,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "navigation": {
+      "transferSize": 1384,
+      "encodedBodySize": 1084,
+      "decodedBodySize": 3511,
+      "deliveryType": ""
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "english-home",
+    "requestedPath": "/en",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "finalPath": "/en",
+    "h1": "Your family, held in one gentle ecosystem",
+    "homePageCount": 1,
+    "advertisersHeadingPresent": false,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "navigation": {
+      "transferSize": 1384,
+      "encodedBodySize": 1084,
+      "decodedBodySize": 3511,
+      "deliveryType": ""
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "russian-home",
+    "requestedPath": "/ru",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "finalPath": "/ru",
+    "h1": "Более спокойное будущее для каждой семьи",
+    "homePageCount": 1,
+    "advertisersHeadingPresent": false,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/HomePage-DQGvjqvx.js"
+    ],
+    "navigation": {
+      "transferSize": 1384,
+      "encodedBodySize": 1084,
+      "decodedBodySize": 3511,
+      "deliveryType": ""
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "advertisers",
+    "requestedPath": "/en/advertisers",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "finalPath": "/en/advertisers",
+    "h1": "Reach the Family Audience",
+    "homePageCount": 0,
+    "advertisersHeadingPresent": true,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/AdvertisersPage-5-a0yIQL.js"
+    ],
+    "navigation": {
+      "transferSize": 1384,
+      "encodedBodySize": 1084,
+      "decodedBodySize": 3511,
+      "deliveryType": ""
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "investors",
+    "requestedPath": "/en/investors",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "finalPath": "/en/investors",
+    "h1": "The Future of Family Intelligence",
+    "homePageCount": 0,
+    "advertisersHeadingPresent": false,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/InvestorsPage-U8A7LaQ4.js"
+    ],
+    "navigation": {
+      "transferSize": 1384,
+      "encodedBodySize": 1084,
+      "decodedBodySize": 3511,
+      "deliveryType": ""
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  {
+    "name": "community",
+    "requestedPath": "/en/community",
+    "httpStatus": 200,
+    "httpRedirects": 0,
+    "finalPath": "/en/community",
+    "h1": "Families Grow Stronger Together",
+    "homePageCount": 0,
+    "advertisersHeadingPresent": false,
+    "scrollY": 0,
+    "routeChunks": [
+      "http://127.0.0.1:4173/assets/CommunityPage-CWLirPhm.js"
+    ],
+    "navigation": {
+      "transferSize": 1384,
+      "encodedBodySize": 1084,
+      "decodedBodySize": 3511,
+      "deliveryType": ""
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  }
+]

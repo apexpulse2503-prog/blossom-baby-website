@@ -1,0 +1,114 @@
+[
+  {
+    "name": "root",
+    "requested": "/",
+    "status": 200,
+    "finalPath": "/en",
+    "httpRedirects": [],
+    "homeCount": 1,
+    "advertiserHeading": false,
+    "h1": "Your family, held in one gentle ecosystem",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "routeChunks": [
+      "HomePage-DLs1R5l0.js"
+    ]
+  },
+  {
+    "name": "en",
+    "requested": "/en",
+    "status": 200,
+    "finalPath": "/en",
+    "httpRedirects": [],
+    "homeCount": 1,
+    "advertiserHeading": false,
+    "h1": "Your family, held in one gentle ecosystem",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "routeChunks": [
+      "HomePage-DLs1R5l0.js"
+    ]
+  },
+  {
+    "name": "ru",
+    "requested": "/ru",
+    "status": 200,
+    "finalPath": "/ru",
+    "httpRedirects": [],
+    "homeCount": 1,
+    "advertiserHeading": false,
+    "h1": "Более спокойное будущее для каждой семьи",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "routeChunks": [
+      "HomePage-DLs1R5l0.js"
+    ]
+  },
+  {
+    "name": "homepage",
+    "requested": "/en",
+    "status": 200,
+    "finalPath": "/en",
+    "httpRedirects": [],
+    "homeCount": 1,
+    "advertiserHeading": false,
+    "h1": "Your family, held in one gentle ecosystem",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "routeChunks": [
+      "HomePage-DLs1R5l0.js"
+    ]
+  },
+  {
+    "name": "advertisers",
+    "requested": "/en/advertisers",
+    "status": 200,
+    "finalPath": "/en/advertisers",
+    "httpRedirects": [],
+    "homeCount": 0,
+    "advertiserHeading": true,
+    "h1": "Reach the Family Audience",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "routeChunks": [
+      "AdvertisersPage-DT2KBZ4A.js"
+    ]
+  },
+  {
+    "name": "investors",
+    "requested": "/en/investors",
+    "status": 200,
+    "finalPath": "/en/investors",
+    "httpRedirects": [],
+    "homeCount": 0,
+    "advertiserHeading": false,
+    "h1": "The Future of Family Intelligence",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "routeChunks": [
+      "InvestorsPage-gvCAHHSJ.js"
+    ]
+  },
+  {
+    "name": "community",
+    "requested": "/en/community",
+    "status": 200,
+    "finalPath": "/en/community",
+    "httpRedirects": [],
+    "homeCount": 0,
+    "advertiserHeading": false,
+    "h1": "Families Grow Stronger Together",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "routeChunks": [
+      "CommunityPage-8pXiZTxb.js"
+    ]
+  }
+]

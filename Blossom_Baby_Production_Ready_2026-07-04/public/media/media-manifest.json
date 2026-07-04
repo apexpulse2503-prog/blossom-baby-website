@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "policy": {
+    "publicOnly": true,
+    "sameOriginPreferred": true,
+    "externalCdnAllowed": false,
+    "publishedRequiresReviewedAsset": true
+  },
+  "directories": {
+    "leiaImages": "/media/leia/images/",
+    "leiaVideos": "/media/leia/videos/",
+    "leiaShorts": "/media/leia/shorts/",
+    "leiaPodcast": "/media/leia/podcast/",
+    "leiaThumbnails": "/media/leia/thumbnails/",
+    "websiteHero": "/media/website/hero/",
+    "websiteSections": "/media/website/sections/",
+    "websiteCommunity": "/media/website/community/",
+    "websiteHealthcare": "/media/website/healthcare/",
+    "websiteAdvertisers": "/media/website/advertisers/",
+    "websiteInvestors": "/media/website/investors/",
+    "appScreens": "/media/app/screens/",
+    "videoHorizontal": "/media/videos/16x9/",
+    "videoVertical": "/media/videos/9x16/",
+    "videoSquare": "/media/videos/1x1/",
+    "videoCaptions": "/media/videos/captions/",
+    "socialInstagram": "/media/social/instagram/",
+    "socialTikTok": "/media/social/tiktok/",
+    "socialYouTube": "/media/social/youtube/",
+    "socialTelegram": "/media/social/telegram/",
+    "socialLinkedIn": "/media/social/linkedin/",
+    "socialX": "/media/social/x/",
+    "socialFacebook": "/media/social/facebook/"
+  },
+  "catalogSource": "src/media/repository.ts",
+  "allowedExtensions": ["avif", "webp", "jpg", "jpeg", "png", "mp4", "webm", "mp3", "m4a"]
+}

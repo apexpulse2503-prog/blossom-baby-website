@@ -1,0 +1,234 @@
+[
+  {
+    "route": "/",
+    "controls": 83,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      },
+      {
+        "href": "/ru/investors",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=healthcare",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=investors",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=partners",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "route": "/en",
+    "controls": 117,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/en/contact",
+        "status": 200
+      },
+      {
+        "href": "/en#early-access",
+        "status": 200
+      },
+      {
+        "href": "/en/leia/articles",
+        "status": 200
+      },
+      {
+        "href": "/en/leia/ask",
+        "status": 200
+      },
+      {
+        "href": "/en/contact?topic=press",
+        "status": 200
+      },
+      {
+        "href": "/en/advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact?topic=healthcare",
+        "status": 200
+      },
+      {
+        "href": "/en/contact?topic=advertisers",
+        "status": 200
+      },
+      {
+        "href": "/en/contact?topic=investors",
+        "status": 200
+      },
+      {
+        "href": "/en/contact?topic=partners",
+        "status": 200
+      },
+      {
+        "href": "/en/ask-leia",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "route": "/ru",
+    "controls": 83,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      },
+      {
+        "href": "/ru/investors",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=healthcare",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=investors",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=partners",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "route": "/advertisers",
+    "controls": 8,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=advertising",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=healthcare",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "route": "/investors",
+    "controls": 5,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=healthcare",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "route": "/community",
+    "controls": 7,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=healthcare",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "route": "/healthcare",
+    "controls": 6,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=healthcare",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "route": "/about-leia",
+    "controls": 5,
+    "emptyLabels": 0,
+    "invalidAnchors": [],
+    "disabledButtons": [],
+    "statuses": [
+      {
+        "href": "/ru#early-access",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact",
+        "status": 200
+      },
+      {
+        "href": "/ru/contact?topic=healthcare",
+        "status": 200
+      }
+    ]
+  }
+]

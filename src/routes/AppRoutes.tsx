@@ -50,6 +50,7 @@ export default function AppRoutes() {
   return (
     <Suspense fallback={<RouteLoading />}>
       <Routes>
+        <Route path="/" element={<LocaleRedirect />} />
         <Route path="/admin/*" element={<AdminPlatformPage />} />
         <Route path="/dashboard" element={<Navigate replace to="/admin/dashboard" />} />
         <Route path="/cms/*" element={<Navigate replace to="/admin/pages" />} />
